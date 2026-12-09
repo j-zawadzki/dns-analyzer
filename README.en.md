@@ -1,5 +1,7 @@
 # dns-analyzer
 
+*Wersja polska: [README.md](README.md)*
+
 Checks the email security of company domains using public DNS records (SPF, DMARC, MTA-STS, CAA) and gives each domain a grade from **A** to **F**.
 
 Anyone can send an email that pretends to come from `@yourcompany.com`. A few DNS records decide whether receiving servers will believe it. This tool checks those records for a list of domains and shows which companies are well protected against email spoofing (phishing) and which are not.

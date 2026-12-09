@@ -1,0 +1,11 @@
+# Wyniki generowane przez skrypty (przyklady sa w folderze przyklad/)
+/domeny_rozbite.csv
+/dns_wyniki.json
+/dns_wyniki_stare.json
+/raport.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

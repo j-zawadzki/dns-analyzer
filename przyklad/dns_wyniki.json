@@ -1,0 +1,6421 @@
+[
+    {
+        "full_dns": "microsoft.com",
+        "base_domain": "microsoft.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "150.171.109.53"
+        ],
+        "ip_dla": "microsoft.com",
+        "mx_servers": [
+            "microsoft-com.mail.protection.outlook.com"
+        ],
+        "ns_servers": [
+            "ns1-39.azure-dns.com",
+            "ns2-39.azure-dns.net",
+            "ns3-39.azure-dns.org",
+            "ns4-39.azure-dns.info"
+        ],
+        "spf_services": [
+            "_spf-a.microsoft.com",
+            "_spf-b.microsoft.com",
+            "_spf-ssg-a.msft.net",
+            "_spf1-meo.microsoft.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": true,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "www.microsoft.com",
+        "base_domain": "microsoft.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "23.197.162.102"
+        ],
+        "ip_dla": "www.microsoft.com",
+        "mx_servers": [
+            "microsoft-com.mail.protection.outlook.com"
+        ],
+        "ns_servers": [
+            "ns1-39.azure-dns.com",
+            "ns2-39.azure-dns.net",
+            "ns3-39.azure-dns.org",
+            "ns4-39.azure-dns.info"
+        ],
+        "spf_services": [
+            "_spf-a.microsoft.com",
+            "_spf-b.microsoft.com",
+            "_spf-ssg-a.msft.net",
+            "_spf1-meo.microsoft.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": true,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "support.microsoft.com",
+        "base_domain": "microsoft.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "150.171.109.53"
+        ],
+        "ip_dla": "support.microsoft.com",
+        "mx_servers": [
+            "microsoft-com.mail.protection.outlook.com"
+        ],
+        "ns_servers": [
+            "ns1-39.azure-dns.com",
+            "ns2-39.azure-dns.net",
+            "ns3-39.azure-dns.org",
+            "ns4-39.azure-dns.info"
+        ],
+        "spf_services": [
+            "_spf-a.microsoft.com",
+            "_spf-b.microsoft.com",
+            "_spf-ssg-a.msft.net",
+            "_spf1-meo.microsoft.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": true,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.com",
+        "base_domain": "google.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.251.98.102",
+            "142.251.98.138",
+            "142.251.98.100",
+            "142.251.98.113",
+            "142.251.98.101",
+            "142.251.98.139"
+        ],
+        "ip_dla": "google.com",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [
+            "_spf.google.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": true,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "youtube.com",
+        "base_domain": "youtube.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.250.109.136",
+            "142.250.109.93",
+            "142.250.109.190",
+            "142.250.109.91"
+        ],
+        "ip_dla": "youtube.com",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [
+            "google.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "facebook.com",
+        "base_domain": "facebook.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "31.13.72.36"
+        ],
+        "ip_dla": "facebook.com",
+        "mx_servers": [
+            "smtpin.vvv.facebook.com"
+        ],
+        "ns_servers": [
+            "a.ns.facebook.com",
+            "b.ns.facebook.com",
+            "c.ns.facebook.com",
+            "d.ns.facebook.com"
+        ],
+        "spf_services": [
+            "_spf.facebook.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": true,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "baidu.com",
+        "base_domain": "baidu.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "124.237.177.164",
+            "110.242.74.102",
+            "111.63.65.103",
+            "111.63.65.247"
+        ],
+        "ip_dla": "baidu.com",
+        "mx_servers": [
+            "mx.maillb.baidu.com",
+            "mx.baidu.com"
+        ],
+        "ns_servers": [
+            "dns.baidu.com",
+            "ns2.baidu.com",
+            "ns3.baidu.com",
+            "ns4.baidu.com",
+            "ns7.baidu.com"
+        ],
+        "spf_services": [
+            "spf1.baidu.com",
+            "spf2.baidu.com",
+            "spf3.baidu.com",
+            "spf4.baidu.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "yahoo.com",
+        "base_domain": "yahoo.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "74.6.231.21",
+            "74.6.143.26",
+            "74.6.143.25",
+            "74.6.231.20",
+            "98.137.11.164",
+            "98.137.11.163"
+        ],
+        "ip_dla": "yahoo.com",
+        "mx_servers": [
+            "mta5.am0.yahoodns.net",
+            "mta7.am0.yahoodns.net",
+            "mta6.am0.yahoodns.net"
+        ],
+        "ns_servers": [
+            "ns1.yahoo.com",
+            "ns2.yahoo.com",
+            "ns3.yahoo.com",
+            "ns4.yahoo.com",
+            "ns5.yahoo.com"
+        ],
+        "spf_services": [
+            "_spf.mail.yahoo.com"
+        ],
+        "spf_all": "?all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": true,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "amazon.com",
+        "base_domain": "amazon.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "98.87.170.74",
+            "98.82.161.185",
+            "98.87.170.71"
+        ],
+        "ip_dla": "amazon.com",
+        "mx_servers": [
+            "amazon-smtp.amazon.com"
+        ],
+        "ns_servers": [
+            "ns-1447.awsdns-52.org",
+            "ns-1707.awsdns-21.co.uk",
+            "ns-264.awsdns-33.com",
+            "ns-521.awsdns-01.net"
+        ],
+        "spf_services": [
+            "spf1.amazon.com",
+            "spf2.amazon.com",
+            "amazonses.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "wikipedia.org",
+        "base_domain": "wikipedia.org",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "185.15.59.224"
+        ],
+        "ip_dla": "wikipedia.org",
+        "mx_servers": [
+            "mx-in1001.wikimedia.org",
+            "mx-in2001.wikimedia.org"
+        ],
+        "ns_servers": [
+            "ns0.wikimedia.org",
+            "ns1.wikimedia.org",
+            "ns2.wikimedia.org"
+        ],
+        "spf_services": [
+            "_cidrs.wikimedia.org"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "qq.com",
+        "base_domain": "qq.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "113.108.81.189",
+            "203.205.254.157",
+            "123.150.76.218"
+        ],
+        "ip_dla": "qq.com",
+        "mx_servers": [
+            "mx3.qq.com",
+            "mx2.qq.com",
+            "mx1.qq.com"
+        ],
+        "ns_servers": [
+            "ns1.qq.com",
+            "ns2.qq.com",
+            "ns3.qq.com",
+            "ns4.qq.com"
+        ],
+        "spf_services": [
+            "spf.mail.qq.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.co.in",
+        "base_domain": "google.co.in",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.250.109.94"
+        ],
+        "ip_dla": "google.co.in",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "twitter.com",
+        "base_domain": "twitter.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "172.66.0.227"
+        ],
+        "ip_dla": "twitter.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "alt3.aspmx.l.google.com",
+            "alt4.aspmx.l.google.com"
+        ],
+        "ns_servers": [
+            "a.r06.twtrdns.net",
+            "a.u06.twtrdns.net",
+            "b.r06.twtrdns.net",
+            "b.u06.twtrdns.net",
+            "c.r06.twtrdns.net",
+            "c.u06.twtrdns.net",
+            "d.r06.twtrdns.net",
+            "d.u06.twtrdns.net"
+        ],
+        "spf_services": [
+            "_spf.google.com",
+            "_thirdparty.twitter.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "live.com",
+        "base_domain": "live.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "204.79.197.212"
+        ],
+        "ip_dla": "live.com",
+        "mx_servers": [
+            "live-com.olc.protection.outlook.com"
+        ],
+        "ns_servers": [
+            "ns1-37.azure-dns.com",
+            "ns2-37.azure-dns.net",
+            "ns3-37.azure-dns.org",
+            "ns4-37.azure-dns.info"
+        ],
+        "spf_services": [
+            "spf-a.hotmail.com",
+            "spf-b.hotmail.com",
+            "spf-c.hotmail.com",
+            "spf-d.hotmail.com",
+            "spf.protection.outlook.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "none",
+        "dmarc_sp": "quarantine",
+        "dmarc_pct": 100,
+        "mta_sts": true,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "taobao.com",
+        "base_domain": "taobao.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "59.82.122.140",
+            "59.82.43.238",
+            "59.82.122.165",
+            "59.82.122.130",
+            "59.82.121.163",
+            "59.82.43.239",
+            "59.82.43.234",
+            "59.82.44.240"
+        ],
+        "ip_dla": "taobao.com",
+        "mx_servers": [
+            "mx1.alibaba-inc.com"
+        ],
+        "ns_servers": [
+            "ns4.taobao.com",
+            "ns5.taobao.com",
+            "ns6.taobao.com",
+            "ns7.taobao.com"
+        ],
+        "spf_services": [
+            "spf1.staff.mail.aliyun.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "msn.com",
+        "base_domain": "msn.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "204.79.197.219"
+        ],
+        "ip_dla": "msn.com",
+        "mx_servers": [
+            "msn-com.olc.protection.outlook.com"
+        ],
+        "ns_servers": [
+            "dns1.p08.nsone.net",
+            "dns2.p08.nsone.net",
+            "dns3.p08.nsone.net",
+            "dns4.p08.nsone.net",
+            "ns1-204.azure-dns.com",
+            "ns2-204.azure-dns.net",
+            "ns3-204.azure-dns.org",
+            "ns4-204.azure-dns.info"
+        ],
+        "spf_services": [
+            "spf.protection.outlook.com",
+            "spf-a.hotmail.com",
+            "spf-b.hotmail.com",
+            "spf-c.hotmail.com",
+            "spf-d.hotmail.com",
+            "_spf-ssg-a.microsoft.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "none",
+        "dmarc_sp": "quarantine",
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "sina.com.cn",
+        "base_domain": "sina.com.cn",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "36.51.254.91"
+        ],
+        "ip_dla": "sina.com.cn",
+        "mx_servers": [
+            "freemx3.sinamail.sina.com.cn",
+            "freemx2.sinamail.sina.com.cn",
+            "freemx1.sinamail.sina.com.cn"
+        ],
+        "ns_servers": [
+            "ns1.sina.com.cn",
+            "ns2.sina.com.cn",
+            "ns3.sina.com.cn",
+            "ns4.sina.com.cn"
+        ],
+        "spf_services": [
+            "spf.sinamail.sina.com.cn"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "yahoo.co.jp",
+        "base_domain": "yahoo.co.jp",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "182.22.23.252",
+            "124.83.190.124",
+            "124.83.187.252",
+            "118.151.252.252",
+            "118.151.252.124",
+            "182.22.23.124",
+            "124.83.187.124",
+            "124.83.190.252"
+        ],
+        "ip_dla": "yahoo.co.jp",
+        "mx_servers": [
+            "mx1.mail.yahoo.co.jp",
+            "mx2.mail.yahoo.co.jp",
+            "mx3.mail.yahoo.co.jp",
+            "mx5.mail.yahoo.co.jp"
+        ],
+        "ns_servers": [
+            "ns01.yahoo.co.jp",
+            "ns02.yahoo.co.jp",
+            "ns11.yahoo.co.jp",
+            "ns12.yahoo.co.jp"
+        ],
+        "spf_services": [
+            "spf.yahoo.co.jp"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.co.jp",
+        "base_domain": "google.co.jp",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.250.109.94"
+        ],
+        "ip_dla": "google.co.jp",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "linkedin.com",
+        "base_domain": "linkedin.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "130.211.32.14"
+        ],
+        "ip_dla": "linkedin.com",
+        "mx_servers": [
+            "mail-1.linkedin.com",
+            "mail-2.linkedin.com",
+            "mail-3.linkedin.com"
+        ],
+        "ns_servers": [
+            "dns1.p09.nsone.net",
+            "dns2.p09.nsone.net",
+            "dns3.p09.nsone.net",
+            "dns4.p09.nsone.net",
+            "ns1-42.azure-dns.com",
+            "ns2-42.azure-dns.net",
+            "ns3-42.azure-dns.org",
+            "ns4-42.azure-dns.info"
+        ],
+        "spf_services": [],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "weibo.com",
+        "base_domain": "weibo.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "36.51.224.126",
+            "36.51.224.123"
+        ],
+        "ip_dla": "weibo.com",
+        "mx_servers": [
+            "mx.sina.net"
+        ],
+        "ns_servers": [
+            "ns1.sina.com.cn",
+            "ns2.sina.com.cn",
+            "ns3.sina.com",
+            "ns3.sina.com.cn",
+            "ns4.sina.com",
+            "ns4.sina.com.cn"
+        ],
+        "spf_services": [
+            "spf.weibo.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "bing.com",
+        "base_domain": "bing.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "150.171.28.10",
+            "150.171.27.10"
+        ],
+        "ip_dla": "bing.com",
+        "mx_servers": [
+            "bing-com.mail.protection.outlook.com"
+        ],
+        "ns_servers": [
+            "dns1.p09.nsone.net",
+            "dns2.p09.nsone.net",
+            "dns3.p09.nsone.net",
+            "dns4.p09.nsone.net",
+            "ns1-204.azure-dns.com",
+            "ns2-204.azure-dns.net",
+            "ns3-204.azure-dns.org",
+            "ns4-204.azure-dns.info"
+        ],
+        "spf_services": [
+            "spf.protection.outlook.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "yandex.ru",
+        "base_domain": "yandex.ru",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "77.88.44.55",
+            "77.88.55.88",
+            "5.255.255.77"
+        ],
+        "ip_dla": "yandex.ru",
+        "mx_servers": [
+            "mx.yandex.ru"
+        ],
+        "ns_servers": [
+            "ns1.yandex.ru",
+            "ns2.yandex.ru"
+        ],
+        "spf_services": [
+            "_spf.yandex.ru"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "none",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "vk.com",
+        "base_domain": "vk.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "87.240.129.133",
+            "87.240.132.72",
+            "87.240.137.164",
+            "87.240.132.78",
+            "87.240.132.67",
+            "93.186.225.194"
+        ],
+        "ip_dla": "vk.com",
+        "mx_servers": [
+            "mxs.mail.ru"
+        ],
+        "ns_servers": [
+            "ns1.vk.com",
+            "ns2.vk.com",
+            "ns3.vk.com",
+            "ns4.vk.com"
+        ],
+        "spf_services": [
+            "_spf.google.com",
+            "_spf.mail.ru"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": "reject",
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "hao123.com",
+        "base_domain": "hao123.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "110.242.74.173",
+            "111.63.102.184"
+        ],
+        "ip_dla": "hao123.com",
+        "mx_servers": [],
+        "ns_servers": [
+            "dns.baidu.com",
+            "ns1.baidu.com",
+            "ns1.hao123.com",
+            "ns2.baidu.com",
+            "ns3.baidu.com",
+            "ns4.baidu.com"
+        ],
+        "spf_services": [
+            "spf1.baidu.com",
+            "spf2.baidu.com",
+            "spf3.baidu.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "instagram.com",
+        "base_domain": "instagram.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "57.144.112.34"
+        ],
+        "ip_dla": "instagram.com",
+        "mx_servers": [
+            "mxa-00082601.gslb.pphosted.com",
+            "mxb-00082601.gslb.pphosted.com",
+            "mx0b-00082601.pphosted.com",
+            "mx0a-00082601.pphosted.com"
+        ],
+        "ns_servers": [
+            "a.ns.instagram.com",
+            "b.ns.instagram.com",
+            "c.ns.instagram.com",
+            "d.ns.instagram.com"
+        ],
+        "spf_services": [
+            "facebookmail.com",
+            "_spf.fb.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "ebay.com",
+        "base_domain": "ebay.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "2.21.23.217",
+            "2.21.23.226",
+            "2.21.23.223",
+            "2.21.23.209",
+            "2.21.23.214",
+            "2.21.23.205",
+            "2.21.23.222",
+            "2.21.23.227",
+            "2.21.23.197"
+        ],
+        "ip_dla": "ebay.com",
+        "mx_servers": [
+            "mx1.hc2186-24.iphmx.com",
+            "mx2.hc2186-24.iphmx.com"
+        ],
+        "ns_servers": [
+            "dns1.p06.nsone.net",
+            "dns2.p06.nsone.net",
+            "dns3.p06.nsone.net",
+            "dns4.p06.nsone.net",
+            "ns01.ebaydns.com",
+            "ns02.ebaydns.com",
+            "ns03.ebaydns.com",
+            "ns04.ebaydns.com"
+        ],
+        "spf_services": [
+            "c._spf.ebay.com",
+            "p._spf.ebay.com",
+            "p2._spf.ebay.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.de",
+        "base_domain": "google.de",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.250.109.94"
+        ],
+        "ip_dla": "google.de",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "amazon.co.jp",
+        "base_domain": "amazon.co.jp",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "18.246.99.104",
+            "18.246.95.183",
+            "18.246.98.187"
+        ],
+        "ip_dla": "amazon.co.jp",
+        "mx_servers": [
+            "amazon-smtp.amazon.com"
+        ],
+        "ns_servers": [
+            "ns-1527.awsdns-62.org",
+            "ns-1736.awsdns-25.co.uk",
+            "ns-177.awsdns-22.com",
+            "ns-587.awsdns-09.net"
+        ],
+        "spf_services": [
+            "amazon.com",
+            "spf-bma.mpme.jp"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "mail.ru",
+        "base_domain": "mail.ru",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "185.180.201.1",
+            "90.156.232.4",
+            "89.221.239.1"
+        ],
+        "ip_dla": "mail.ru",
+        "mx_servers": [
+            "mxs.mail.ru"
+        ],
+        "ns_servers": [
+            "ns1.mail.ru",
+            "ns2.mail.ru"
+        ],
+        "spf_services": [
+            "_spf.mail.ru"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": true,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "tmall.com",
+        "base_domain": "tmall.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "59.82.133.135",
+            "59.82.44.54",
+            "59.82.133.133",
+            "59.82.120.115",
+            "59.82.133.159",
+            "59.82.44.30",
+            "59.82.44.45",
+            "59.82.43.82"
+        ],
+        "ip_dla": "tmall.com",
+        "mx_servers": [
+            "mx1.alibaba-inc.com"
+        ],
+        "ns_servers": [
+            "ns4.taobao.com",
+            "ns5.taobao.com",
+            "ns6.taobao.com",
+            "ns7.taobao.com"
+        ],
+        "spf_services": [
+            "spf1.staff.mail.aliyun.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "360.cn",
+        "base_domain": "360.cn",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "106.63.103.5",
+            "36.99.171.154"
+        ],
+        "ip_dla": "360.cn",
+        "mx_servers": [
+            "mx4.qihoo.net",
+            "mx5.qihoo.net",
+            "mx6.qihoo.net"
+        ],
+        "ns_servers": [
+            "dns1.360safe.com",
+            "dns2.360safe.com",
+            "dns3.360safe.com",
+            "dns7.360safe.com",
+            "dns8.360safe.com",
+            "dns9.360safe.com"
+        ],
+        "spf_services": [
+            "spf0.360.cn",
+            "spf1.360.cn",
+            "spf1.jx.360.cn",
+            "spf2.jx.360.cn"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "none",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.co.uk",
+        "base_domain": "google.co.uk",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.251.98.94"
+        ],
+        "ip_dla": "google.co.uk",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "pinterest.com",
+        "base_domain": "pinterest.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "151.101.0.84",
+            "151.101.128.84",
+            "151.101.64.84",
+            "151.101.192.84"
+        ],
+        "ip_dla": "pinterest.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "alt3.aspmx.l.google.com",
+            "alt4.aspmx.l.google.com"
+        ],
+        "ns_servers": [
+            "ns10.pinterest.com",
+            "ns5.pinterest.com",
+            "ns6.pinterest.com",
+            "ns9.pinterest.com"
+        ],
+        "spf_services": [
+            "_spf.pinterest.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.ru",
+        "base_domain": "google.ru",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.250.130.94"
+        ],
+        "ip_dla": "google.ru",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "reddit.com",
+        "base_domain": "reddit.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "151.101.193.140",
+            "151.101.1.140",
+            "151.101.65.140",
+            "151.101.129.140"
+        ],
+        "ip_dla": "reddit.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "aspmx2.googlemail.com",
+            "aspmx3.googlemail.com"
+        ],
+        "ns_servers": [
+            "ns-1029.awsdns-00.org",
+            "ns-1887.awsdns-43.co.uk",
+            "ns-378.awsdns-47.com",
+            "ns-557.awsdns-05.net"
+        ],
+        "spf_services": [
+            "spf0.reddit.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.com.br",
+        "base_domain": "google.com.br",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.250.130.94"
+        ],
+        "ip_dla": "google.com.br",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "t.co",
+        "base_domain": "t.co",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "162.159.140.229"
+        ],
+        "ip_dla": "t.co",
+        "mx_servers": [],
+        "ns_servers": [
+            "a.r06.twtrdns.net",
+            "a.u06.twtrdns.net",
+            "b.r06.twtrdns.net",
+            "b.u06.twtrdns.net",
+            "c.r06.twtrdns.net",
+            "c.u06.twtrdns.net",
+            "d.r06.twtrdns.net",
+            "d.u06.twtrdns.net"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "netflix.com",
+        "base_domain": "netflix.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "207.45.73.1",
+            "207.45.72.1"
+        ],
+        "ip_dla": "netflix.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "aspmx2.googlemail.com",
+            "aspmx3.googlemail.com"
+        ],
+        "ns_servers": [
+            "ns-1372.awsdns-43.org",
+            "ns-1984.awsdns-56.co.uk",
+            "ns-659.awsdns-18.net",
+            "ns-81.awsdns-10.com"
+        ],
+        "spf_services": [
+            "_spf_ipv4.netflix.com",
+            "_spf.google.com",
+            "amazonses.com",
+            "servers.mcsv.net",
+            "_spf.salesforce.com",
+            "_spf.createsend.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.fr",
+        "base_domain": "google.fr",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.250.109.94"
+        ],
+        "ip_dla": "google.fr",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "sohu.com",
+        "base_domain": "sohu.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "109.244.23.96",
+            "211.100.53.32",
+            "61.135.164.50",
+            "116.130.217.3",
+            "39.156.83.199",
+            "110.43.83.35"
+        ],
+        "ip_dla": "sohu.com",
+        "mx_servers": [
+            "sohumx2.sohu.com",
+            "sohumx1.sohu.com",
+            "sohumx.h.a.sohu.com"
+        ],
+        "ns_servers": [
+            "ns11.sohu.com",
+            "ns12.sohu.com",
+            "ns13.sohu.com",
+            "ns14.sohu.com",
+            "ns15.sohu.com",
+            "ns16.sohu.com"
+        ],
+        "spf_services": [
+            "spf.sohu.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "paypal.com",
+        "base_domain": "paypal.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "151.101.3.1",
+            "151.101.195.1",
+            "162.159.141.96"
+        ],
+        "ip_dla": "paypal.com",
+        "mx_servers": [
+            "mx1.paypalcorp.com",
+            "mx2.paypalcorp.com"
+        ],
+        "ns_servers": [
+            "ns1-pchnet.paypal.com",
+            "ns2-pchnet.paypal.com",
+            "pdns100.ultradns.com",
+            "pdns100.ultradns.net"
+        ],
+        "spf_services": [
+            "pp._spf.paypal.com",
+            "3ph1._spf.paypal.com",
+            "3ph2._spf.paypal.com",
+            "3ph3._spf.paypal.com",
+            "3ph4._spf.paypal.com",
+            "sendgrid.net",
+            "aspmx.pardot.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "wordpress.com",
+        "base_domain": "wordpress.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "192.0.78.17",
+            "192.0.78.9"
+        ],
+        "ip_dla": "wordpress.com",
+        "mx_servers": [
+            "mx-ams.automattic.com",
+            "mx-dfw.automattic.com"
+        ],
+        "ns_servers": [
+            "ns1.wordpress.com",
+            "ns2.wordpress.com",
+            "ns3.wordpress.com",
+            "ns4.wordpress.com"
+        ],
+        "spf_services": [
+            "_spf.automattic.com",
+            "servers.mcsv.net",
+            "_spf-wwd.automattic.com",
+            "mail.zendesk.com",
+            "sendgrid.net",
+            "145630858.spf04.hubspotemail.net",
+            "amazonses.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.it",
+        "base_domain": "google.it",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.250.120.94"
+        ],
+        "ip_dla": "google.it",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.es",
+        "base_domain": "google.es",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.250.109.94"
+        ],
+        "ip_dla": "google.es",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "blogspot.com",
+        "base_domain": "blogspot.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.251.98.191"
+        ],
+        "ip_dla": "blogspot.com",
+        "mx_servers": [],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "gmw.cn",
+        "base_domain": "gmw.cn",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "47.93.60.29"
+        ],
+        "ip_dla": "gmw.cn",
+        "mx_servers": [
+            "mail.gmw.cn"
+        ],
+        "ns_servers": [
+            "dns1.zdnscloud.info",
+            "gmw.zdnscloud.net",
+            "gmw.zdnscloud.org"
+        ],
+        "spf_services": [
+            "spf.gmw.cn"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "onclickads.net",
+        "base_domain": "onclickads.net",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "139.45.197.105"
+        ],
+        "ip_dla": "onclickads.net",
+        "mx_servers": [
+            "relay.bestofpost.com",
+            "alt1.aspmx.l.google.com",
+            "aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "aspmx2.googlemail.com",
+            "aspmx3.googlemail.com"
+        ],
+        "ns_servers": [
+            "ns-1454.awsdns-53.org",
+            "ns-1828.awsdns-36.co.uk",
+            "ns-233.awsdns-29.com",
+            "ns-599.awsdns-10.net"
+        ],
+        "spf_services": [
+            "_spf.elasticemail.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "tumblr.com",
+        "base_domain": "tumblr.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "192.0.77.40"
+        ],
+        "ip_dla": "tumblr.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "aspmx3.googlemail.com",
+            "aspmx2.googlemail.com"
+        ],
+        "ns_servers": [
+            "ns1.tumblr.com",
+            "ns2.tumblr.com",
+            "ns3.tumblr.com",
+            "ns4.tumblr.com"
+        ],
+        "spf_services": [
+            "_spf.google.com",
+            "_spf.automattic.com",
+            "sendgrid.net",
+            "mail.zendesk.com",
+            "21055259.spf05.hubspotemail.net"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "ok.ru",
+        "base_domain": "ok.ru",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "217.20.157.145",
+            "5.61.21.121"
+        ],
+        "ip_dla": "ok.ru",
+        "mx_servers": [
+            "mxs.mail.ru"
+        ],
+        "ns_servers": [
+            "ns1.ok.ru",
+            "ns2.ok.ru",
+            "ns3.ok.ru"
+        ],
+        "spf_services": [
+            "astrum-nival.com",
+            "_spf.mail.ru",
+            "_spf.notify.mail.ru",
+            "spf.unisender.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "imgur.com",
+        "base_domain": "imgur.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "199.232.192.193",
+            "199.232.196.193"
+        ],
+        "ip_dla": "imgur.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "aspmx2.googlemail.com",
+            "aspmx3.googlemail.com"
+        ],
+        "ns_servers": [
+            "ns-1198.awsdns-21.org",
+            "ns-1677.awsdns-17.co.uk",
+            "ns-457.awsdns-57.com",
+            "ns-577.awsdns-08.net"
+        ],
+        "spf_services": [
+            "mailgun.org",
+            "amazonses.com",
+            "_spf.google.com",
+            "mail.zendesk.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "aliexpress.com",
+        "base_domain": "aliexpress.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "47.246.111.53",
+            "47.246.75.137"
+        ],
+        "ip_dla": "aliexpress.com",
+        "mx_servers": [
+            "mx2.mail.aliyun.com"
+        ],
+        "ns_servers": [
+            "ns1.alibabadns.com",
+            "ns2.alibabadns.com"
+        ],
+        "spf_services": [
+            "spf1.service.alibaba.com",
+            "spf2.service.alibaba.com",
+            "spf2.ocm.aliyun.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "stackoverflow.com",
+        "base_domain": "stackoverflow.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "198.252.206.1"
+        ],
+        "ip_dla": "stackoverflow.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "alt3.aspmx.l.google.com",
+            "alt4.aspmx.l.google.com"
+        ],
+        "ns_servers": [
+            "damian.ns.cloudflare.com",
+            "sureena.ns.cloudflare.com"
+        ],
+        "spf_services": [
+            "_spf.google.com",
+            "mailgun.org",
+            "sendgrid.net",
+            "mail.zendesk.com",
+            "spf.tipalti.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "apple.com",
+        "base_domain": "apple.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "17.253.144.10"
+        ],
+        "ip_dla": "apple.com",
+        "mx_servers": [
+            "mx-in.g.apple.com",
+            "mx-in-ma.apple.com",
+            "mx-in-rn.apple.com",
+            "mx-in-sg.apple.com",
+            "mx-in-hfd.apple.com",
+            "mx-in-vib.apple.com"
+        ],
+        "ns_servers": [
+            "a.ns.apple.com",
+            "b.ns.apple.com",
+            "c.ns.apple.com",
+            "d.ns.apple.com"
+        ],
+        "spf_services": [
+            "_spf.apple.com",
+            "_spf-txn.apple.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": "reject",
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.com.mx",
+        "base_domain": "google.com.mx",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.250.109.94"
+        ],
+        "ip_dla": "google.com.mx",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "imdb.com",
+        "base_domain": "imdb.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "98.82.155.134",
+            "44.215.137.99",
+            "98.82.158.179"
+        ],
+        "ip_dla": "imdb.com",
+        "mx_servers": [
+            "amazon-smtp.amazon.com"
+        ],
+        "ns_servers": [
+            "ns-1155.awsdns-16.org",
+            "ns-180.awsdns-22.com",
+            "ns-1880.awsdns-43.co.uk",
+            "ns-590.awsdns-09.net"
+        ],
+        "spf_services": [
+            "amazon.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "fc2.com",
+        "base_domain": "fc2.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "199.48.210.152"
+        ],
+        "ip_dla": "fc2.com",
+        "mx_servers": [
+            "mx1001.fc2.com"
+        ],
+        "ns_servers": [
+            "ns-1489.awsdns-58.org",
+            "ns-1834.awsdns-37.co.uk",
+            "ns-214.awsdns-26.com",
+            "ns-616.awsdns-13.net"
+        ],
+        "spf_services": [
+            "barracuda.fc2.com",
+            "spf-old-mail1.fc2.com",
+            "spf-mail-mobile.fc2.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "none",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.com.hk",
+        "base_domain": "google.com.hk",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.250.120.94"
+        ],
+        "ip_dla": "google.com.hk",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "ask.com",
+        "base_domain": "ask.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "185.199.108.153",
+            "185.199.110.153",
+            "185.199.111.153",
+            "185.199.109.153"
+        ],
+        "ip_dla": "ask.com",
+        "mx_servers": [
+            "mxa-0015af01.gslb.pphosted.com",
+            "mxb-0015af01.gslb.pphosted.com"
+        ],
+        "ns_servers": [
+            "blue.foundationdns.com",
+            "blue.foundationdns.net",
+            "blue.foundationdns.org"
+        ],
+        "spf_services": [
+            "%{i}._ip.%{h}._ehlo.%{d}._spf.vali.email",
+            "one.zoho.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "none",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "amazon.de",
+        "base_domain": "amazon.de",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "3.253.177.16",
+            "3.253.171.165",
+            "3.253.168.19"
+        ],
+        "ip_dla": "amazon.de",
+        "mx_servers": [
+            "amazon-smtp.amazon.com"
+        ],
+        "ns_servers": [
+            "ns-1343.awsdns-39.org",
+            "ns-2037.awsdns-62.co.uk",
+            "ns-353.awsdns-44.com",
+            "ns-894.awsdns-47.net"
+        ],
+        "spf_services": [
+            "amazon.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.com.tr",
+        "base_domain": "google.com.tr",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.250.109.94"
+        ],
+        "ip_dla": "google.com.tr",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.ca",
+        "base_domain": "google.ca",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.251.98.94"
+        ],
+        "ip_dla": "google.ca",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "alibaba.com",
+        "base_domain": "alibaba.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "47.246.131.198",
+            "47.246.136.52",
+            "47.246.136.253",
+            "47.246.137.105"
+        ],
+        "ip_dla": "alibaba.com",
+        "mx_servers": [
+            "mx01.mail.alibaba.com",
+            "mx02.mail.alibaba.com"
+        ],
+        "ns_servers": [
+            "ns1.alibabadns.com",
+            "ns2.alibabadns.com"
+        ],
+        "spf_services": [
+            "spf1.alibaba.mail.aliyun.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "office.com",
+        "base_domain": "office.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "13.107.6.156"
+        ],
+        "ip_dla": "office.com",
+        "mx_servers": [],
+        "ns_servers": [
+            "ns1-05.azure-dns.com",
+            "ns2-05.azure-dns.net",
+            "ns3-05.azure-dns.org",
+            "ns4-05.azure-dns.info"
+        ],
+        "spf_services": [],
+        "spf_all": null,
+        "spf_count": 0,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": true,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "rakuten.co.jp",
+        "base_domain": "rakuten.co.jp",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "133.237.182.225"
+        ],
+        "ip_dla": "rakuten.co.jp",
+        "mx_servers": [
+            "rakuten-co-jp.mail.protection.outlook.com"
+        ],
+        "ns_servers": [
+            "ns01.rakuten.ad.jp",
+            "ns02.rakuten.ad.jp",
+            "ns02.rakuten.co.jp",
+            "ns06.rakuten.co.jp"
+        ],
+        "spf_services": [
+            "spf01.rakuten.co.jp",
+            "spf02.rakuten.co.jp"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "tianya.cn",
+        "base_domain": "tianya.cn",
+        "strona_istnieje": false,
+        "hosting_ips": [],
+        "ip_dla": null,
+        "mx_servers": [],
+        "ns_servers": [],
+        "spf_services": [],
+        "spf_all": null,
+        "spf_count": 0,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": [
+            "A tianya.cn",
+            "MX tianya.cn",
+            "NS tianya.cn",
+            "TXT tianya.cn",
+            "TXT _dmarc.tianya.cn",
+            "TXT _mta-sts.tianya.cn",
+            "CAA tianya.cn"
+        ]
+    },
+    {
+        "full_dns": "google.co.id",
+        "base_domain": "google.co.id",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.251.98.94"
+        ],
+        "ip_dla": "google.co.id",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "diply.com",
+        "base_domain": "diply.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "172.67.70.25",
+            "104.26.3.12",
+            "104.26.2.12"
+        ],
+        "ip_dla": "diply.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "alt3.aspmx.l.google.com",
+            "alt4.aspmx.l.google.com"
+        ],
+        "ns_servers": [
+            "aliza.ns.cloudflare.com",
+            "ezra.ns.cloudflare.com"
+        ],
+        "spf_services": [
+            "_spf.google.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "github.com",
+        "base_domain": "github.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "140.82.121.4"
+        ],
+        "ip_dla": "github.com",
+        "mx_servers": [
+            "github-com.mail.protection.outlook.com"
+        ],
+        "ns_servers": [
+            "dns1.p08.nsone.net",
+            "dns2.p08.nsone.net",
+            "dns3.p08.nsone.net",
+            "dns4.p08.nsone.net",
+            "ns-1283.awsdns-32.org",
+            "ns-1707.awsdns-21.co.uk",
+            "ns-421.awsdns-52.com",
+            "ns-520.awsdns-01.net"
+        ],
+        "spf_services": [
+            "spf.protection.outlook.com",
+            "_netblocks.google.com",
+            "_netblocks2.google.com",
+            "mail.zendesk.com",
+            "_spf.salesforce.com",
+            "servers.mcsv.net",
+            "mktomail.com",
+            "sendgrid.net"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": "reject",
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "craigslist.org",
+        "base_domain": "craigslist.org",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "208.82.237.129"
+        ],
+        "ip_dla": "craigslist.org",
+        "mx_servers": [
+            "mxicorpa.craigslist.org"
+        ],
+        "ns_servers": [
+            "ns1a.craigslist.org",
+            "ns1f.craigslist.org",
+            "ns2a.craigslist.org",
+            "ns2f.craigslist.org",
+            "ns9a.craigslist.org",
+            "ns9f.craigslist.org"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": true,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "soso.com",
+        "base_domain": "soso.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "43.163.181.171",
+            "43.129.152.150"
+        ],
+        "ip_dla": "soso.com",
+        "mx_servers": [
+            "mxbiz2.qq.com",
+            "mxbiz1.qq.com"
+        ],
+        "ns_servers": [
+            "ns1.sogou.com",
+            "ns2.sogou.com"
+        ],
+        "spf_services": [],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "go.com",
+        "base_domain": "go.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "13.248.150.189",
+            "76.223.18.1"
+        ],
+        "ip_dla": "go.com",
+        "mx_servers": [],
+        "ns_servers": [
+            "ns1.twdcns.com",
+            "ns2.twdcns.com",
+            "ns3.twdcns.info",
+            "ns4.twdcns.info",
+            "ns5.twdcns.co.uk",
+            "ns6.twdcns.co.uk"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "xinhuanet.com",
+        "base_domain": "xinhuanet.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "154.85.94.36",
+            "156.225.108.40",
+            "154.85.94.27",
+            "154.85.94.34",
+            "154.85.94.31",
+            "156.225.108.41",
+            "154.85.94.32",
+            "154.85.94.29"
+        ],
+        "ip_dla": "xinhuanet.com",
+        "mx_servers": [],
+        "ns_servers": [
+            "ns1.cdns.cn",
+            "ns2.cdns.cn",
+            "ns3.cdns.cn"
+        ],
+        "spf_services": [],
+        "spf_all": null,
+        "spf_count": 0,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "nicovideo.jp",
+        "base_domain": "nicovideo.jp",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "18.66.233.117",
+            "18.66.233.61",
+            "18.66.233.50",
+            "18.66.233.80"
+        ],
+        "ip_dla": "nicovideo.jp",
+        "mx_servers": [],
+        "ns_servers": [
+            "ns-1513.awsdns-61.org",
+            "ns-1747.awsdns-26.co.uk",
+            "ns-433.awsdns-54.com",
+            "ns-864.awsdns-44.net"
+        ],
+        "spf_services": [
+            "amazonses.com",
+            "webcas.net"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "none",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "amazon.co.uk",
+        "base_domain": "amazon.co.uk",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "3.253.170.23",
+            "3.254.236.223",
+            "3.253.181.192"
+        ],
+        "ip_dla": "amazon.co.uk",
+        "mx_servers": [
+            "amazon-smtp.amazon.com"
+        ],
+        "ns_servers": [
+            "ns-1256.awsdns-29.org",
+            "ns-1689.awsdns-19.co.uk",
+            "ns-430.awsdns-53.com",
+            "ns-558.awsdns-05.net"
+        ],
+        "spf_services": [
+            "amazon.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "pixnet.net",
+        "base_domain": "pixnet.net",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "43.213.9.148",
+            "43.212.39.154"
+        ],
+        "ip_dla": "pixnet.net",
+        "mx_servers": [],
+        "ns_servers": [
+            "alexia.ns.cloudflare.com",
+            "jonah.ns.cloudflare.com"
+        ],
+        "spf_services": [],
+        "spf_all": null,
+        "spf_count": 0,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "blogger.com",
+        "base_domain": "blogger.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.250.130.191"
+        ],
+        "ip_dla": "blogger.com",
+        "mx_servers": [
+            "gmr-smtp-in.l.google.com",
+            "alt1.gmr-smtp-in.l.google.com",
+            "alt2.gmr-smtp-in.l.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [
+            "_spf.google.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": "quarantine",
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "amazon.in",
+        "base_domain": "amazon.in",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "3.253.176.101",
+            "3.253.168.43",
+            "3.253.170.100"
+        ],
+        "ip_dla": "amazon.in",
+        "mx_servers": [
+            "amazon-smtp.amazon.com"
+        ],
+        "ns_servers": [
+            "ns-1031.awsdns-00.org",
+            "ns-1579.awsdns-05.co.uk",
+            "ns-310.awsdns-38.com",
+            "ns-793.awsdns-35.net"
+        ],
+        "spf_services": [
+            "amazon.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "outbrain.com",
+        "base_domain": "outbrain.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "151.101.66.132",
+            "151.101.130.132",
+            "151.101.194.132",
+            "151.101.2.132"
+        ],
+        "ip_dla": "outbrain.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "alt3.aspmx.l.google.com",
+            "alt4.aspmx.l.google.com"
+        ],
+        "ns_servers": [
+            "dns1.p07.nsone.net",
+            "dns2.p07.nsone.net",
+            "dns3.p07.nsone.net",
+            "dns4.p07.nsone.net",
+            "ns01.oblookup.com",
+            "ns02.oblookup.com",
+            "ns03.oblookup.com",
+            "ns04.oblookup.com"
+        ],
+        "spf_services": [
+            "_spf1.outbrain.com",
+            "_spf2.outbrain.com",
+            "_spf3.outbrain.com",
+            "stspg-customer.com",
+            "cust-spf.exacttarget.com",
+            "_spf.google.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": "quarantine",
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "cnn.com",
+        "base_domain": "cnn.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "151.101.131.5",
+            "151.101.67.5",
+            "151.101.3.5",
+            "151.101.195.5"
+        ],
+        "ip_dla": "cnn.com",
+        "mx_servers": [
+            "cnn-com.mail.protection.outlook.com"
+        ],
+        "ns_servers": [
+            "ns-1242.awsdns-27.org",
+            "ns-1652.awsdns-14.co.uk",
+            "ns-378.awsdns-47.com",
+            "ns-587.awsdns-09.net"
+        ],
+        "spf_services": [
+            "cnn.com._nspf.vali.email",
+            "%{i}._ip.%{h}._ehlo.%{d}._spf.vali.email",
+            "mail.zendesk.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "googleusercontent.com",
+        "base_domain": "googleusercontent.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.251.98.132"
+        ],
+        "ip_dla": "googleusercontent.com",
+        "mx_servers": [],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [
+            "_spf.google.com"
+        ],
+        "spf_all": "?all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "none",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "cntv.cn",
+        "base_domain": "cntv.cn",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "138.113.92.221"
+        ],
+        "ip_dla": "cntv.cn",
+        "mx_servers": [
+            "mxwcom.263xmail.com",
+            "mxcom.263xmail.com"
+        ],
+        "ns_servers": [
+            "ns3.dnsv4.com",
+            "ns4.dnsv4.com"
+        ],
+        "spf_services": [
+            "spf.qiye.aliyun.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "jd.com",
+        "base_domain": "jd.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "211.144.27.126",
+            "211.144.24.218",
+            "111.13.149.108",
+            "106.39.171.134"
+        ],
+        "ip_dla": "jd.com",
+        "mx_servers": [
+            "mx.jd.com",
+            "mx1.jd.com"
+        ],
+        "ns_servers": [
+            "ns1.jd.com",
+            "ns1.jdcache.com",
+            "ns2.jd.com",
+            "ns2.jdcache.com",
+            "ns3.jd.com",
+            "ns3.jdcache.com",
+            "ns4.jd.com",
+            "ns4.jdcache.com",
+            "ns5.jd.com",
+            "ns5.jdcache.com"
+        ],
+        "spf_services": [
+            "a.spf.jd.com",
+            "b.spf.jd.com",
+            "c.spf.jd.com",
+            "servers.mcsv.net"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "none",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.pl",
+        "base_domain": "google.pl",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.250.130.94"
+        ],
+        "ip_dla": "google.pl",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.com.au",
+        "base_domain": "google.com.au",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.250.109.94"
+        ],
+        "ip_dla": "google.com.au",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "naver.com",
+        "base_domain": "naver.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "223.130.200.236",
+            "223.130.192.248",
+            "223.130.192.247",
+            "223.130.200.219"
+        ],
+        "ip_dla": "naver.com",
+        "mx_servers": [
+            "mx1.mail.naver.com",
+            "mx5.mail.naver.com",
+            "mx4.mail.naver.com",
+            "mx6.mail.naver.com"
+        ],
+        "ns_servers": [
+            "ns1.naver.com",
+            "ns2.naver.com",
+            "ns3.naver.com"
+        ],
+        "spf_services": [],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "none",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "dropbox.com",
+        "base_domain": "dropbox.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "162.125.248.18"
+        ],
+        "ip_dla": "dropbox.com",
+        "mx_servers": [
+            "mxa-001ed902.gslb.pphosted.com",
+            "mxb-001ed902.gslb.pphosted.com"
+        ],
+        "ns_servers": [
+            "ns-1162.awsdns-17.org",
+            "ns-1949.awsdns-51.co.uk",
+            "ns-315.awsdns-39.com",
+            "ns-564.awsdns-06.net"
+        ],
+        "spf_services": [
+            "amazonses.com",
+            "_spf.google.com",
+            "mail.zendesk.com",
+            "mktomail.com",
+            "rp.oracleemaildelivery.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "coccoc.com",
+        "base_domain": "coccoc.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "123.30.175.29"
+        ],
+        "ip_dla": "coccoc.com",
+        "mx_servers": [
+            "coccoc-com.mail.protection.outlook.com"
+        ],
+        "ns_servers": [
+            "ns1.coccoc.io",
+            "ns2.coccoc.vn",
+            "ns3.coccoc.io"
+        ],
+        "spf_services": [
+            "spf.protection.outlook.com",
+            "_spf.mlsend.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "360.com",
+        "base_domain": "360.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "104.192.110.232"
+        ],
+        "ip_dla": "360.com",
+        "mx_servers": [
+            "mx2.ex.360.cn"
+        ],
+        "ns_servers": [
+            "dns1.360safe.com",
+            "dns2.360safe.com",
+            "dns3.360safe.com",
+            "dns4.360safe.com",
+            "dns7.360safe.com",
+            "dns8.360safe.com",
+            "dns9.360safe.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "adobe.com",
+        "base_domain": "adobe.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "2.18.79.140",
+            "2.18.79.141"
+        ],
+        "ip_dla": "adobe.com",
+        "mx_servers": [
+            "adobe-com.mail.protection.outlook.com",
+            "adobe.mail.protection.outlook.com"
+        ],
+        "ns_servers": [
+            "a1-217.akam.net",
+            "a10-64.akam.net",
+            "a13-65.akam.net",
+            "a26-66.akam.net",
+            "a28-67.akam.net",
+            "a7-64.akam.net"
+        ],
+        "spf_services": [
+            "%{d}.55.spf-protect.agari.com",
+            "_spf.intacct.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": "reject",
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "china.com",
+        "base_domain": "china.com",
+        "strona_istnieje": false,
+        "hosting_ips": [],
+        "ip_dla": null,
+        "mx_servers": [
+            "mx-china-com.icoremail.net"
+        ],
+        "ns_servers": [
+            "ns-bgp1.china.com",
+            "ns-bgp2.china.com",
+            "ns1.china.com"
+        ],
+        "spf_services": [
+            "spf.icoremail.net"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "none",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "haosou.com",
+        "base_domain": "haosou.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "104.192.110.226"
+        ],
+        "ip_dla": "haosou.com",
+        "mx_servers": [
+            "mail.aga21.cn"
+        ],
+        "ns_servers": [
+            "dns1.360safe.com",
+            "dns2.360safe.com",
+            "dns3.360safe.com",
+            "dns7.360safe.com",
+            "dns8.360safe.com",
+            "dns9.360safe.com"
+        ],
+        "spf_services": [
+            "spf2.360.cn",
+            "spf1.360.cn"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "microsoftonline.com",
+        "base_domain": "microsoftonline.com",
+        "strona_istnieje": false,
+        "hosting_ips": [],
+        "ip_dla": null,
+        "mx_servers": [
+            "messaging-microsoft-com.mail.protection.outlook.com"
+        ],
+        "ns_servers": [
+            "ns1-38.azure-dns.com",
+            "ns2-38.azure-dns.net",
+            "ns3-38.azure-dns.org",
+            "ns4-38.azure-dns.info"
+        ],
+        "spf_services": [
+            "spfa.microsoftonline.com",
+            "spf-exacttarget.microsoftonline.com",
+            "spf-msods.microsoftonline.com",
+            "spf-mfa.microsoftonline.com",
+            "_spf-ssg-a.microsoft.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "whatsapp.com",
+        "base_domain": "whatsapp.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "57.144.111.32"
+        ],
+        "ip_dla": "whatsapp.com",
+        "mx_servers": [
+            "mxb-00082601.gslb.pphosted.com",
+            "mxa-00082601.gslb.pphosted.com",
+            "mx0a-00082601.pphosted.com",
+            "mx0b-00082601.pphosted.com"
+        ],
+        "ns_servers": [
+            "a.ns.whatsapp.net",
+            "b.ns.whatsapp.net",
+            "c.ns.whatsapp.net",
+            "d.ns.whatsapp.net"
+        ],
+        "spf_services": [
+            "_spf.fb.com",
+            "facebookmail.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "nytimes.com",
+        "base_domain": "nytimes.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "151.101.1.164",
+            "151.101.129.164",
+            "151.101.65.164",
+            "151.101.193.164"
+        ],
+        "ip_dla": "nytimes.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "alt3.aspmx.l.google.com",
+            "alt4.aspmx.l.google.com"
+        ],
+        "ns_servers": [
+            "dns1.p06.nsone.net",
+            "dns2.p06.nsone.net",
+            "dns3.p06.nsone.net",
+            "dns4.p06.nsone.net",
+            "ns-1328.awsdns-38.org",
+            "ns-1652.awsdns-14.co.uk",
+            "ns-244.awsdns-30.com",
+            "ns-635.awsdns-15.net"
+        ],
+        "spf_services": [
+            "nytimes.com._nspf.vali.email",
+            "%{i}._ip.%{h}._ehlo.%{d}._spf.vali.email",
+            "_spf.e.sparkpost.com",
+            "amazonses.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "adnetworkperformance.com",
+        "base_domain": "adnetworkperformance.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "188.114.97.11",
+            "188.114.96.11"
+        ],
+        "ip_dla": "adnetworkperformance.com",
+        "mx_servers": [],
+        "ns_servers": [
+            "hank.ns.cloudflare.com",
+            "lady.ns.cloudflare.com"
+        ],
+        "spf_services": [],
+        "spf_all": null,
+        "spf_count": 0,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "flipkart.com",
+        "base_domain": "flipkart.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "103.243.33.77"
+        ],
+        "ip_dla": "flipkart.com",
+        "mx_servers": [
+            "eu-smtp-inbound-1.mimecast.com",
+            "eu-smtp-inbound-2.mimecast.com"
+        ],
+        "ns_servers": [
+            "sdns14.ultradns.biz",
+            "sdns14.ultradns.com",
+            "sdns14.ultradns.net",
+            "sdns14.ultradns.org"
+        ],
+        "spf_services": [
+            "eu._netblocks.mimecast.com",
+            "zoho.flipkart.com",
+            "_spf.google.com",
+            "spf.protection.outlook.com",
+            "spf.flipkart.com",
+            "sendclean.net",
+            "_spf-emea.onbmc.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "chase.com",
+        "base_domain": "chase.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "146.143.83.57",
+            "146.143.13.57",
+            "146.143.141.57"
+        ],
+        "ip_dla": "chase.com",
+        "mx_servers": [
+            "cluster14.us.messagelabs.com",
+            "cluster14a.us.messagelabs.com"
+        ],
+        "ns_servers": [
+            "ns0119.secondary.cloudflare.com",
+            "ns0140.secondary.cloudflare.com",
+            "ns05.jpmorganchase.com",
+            "ns06.jpmorganchase.com",
+            "ns1.jpmorganchase.com",
+            "ns2.jpmorganchase.com"
+        ],
+        "spf_services": [
+            "tpo.chase.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "sogou.com",
+        "base_domain": "sogou.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "43.163.181.171",
+            "43.129.152.150"
+        ],
+        "ip_dla": "sogou.com",
+        "mx_servers": [
+            "mx.sogou.com"
+        ],
+        "ns_servers": [
+            "ns1.sogou.com",
+            "ns2.sogou.com"
+        ],
+        "spf_services": [],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "alipay.com",
+        "base_domain": "alipay.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "110.76.8.255",
+            "110.75.130.45"
+        ],
+        "ip_dla": "alipay.com",
+        "mx_servers": [
+            "mx1.qiye.aliyun.com",
+            "mx2.qiye.aliyun.com",
+            "mx3.qiye.aliyun.com"
+        ],
+        "ns_servers": [
+            "ns1.alipay.com",
+            "ns2.alipay.com",
+            "ns3.alipay.com",
+            "ns4.alipay.com"
+        ],
+        "spf_services": [
+            "spf.qiye.aliyun.com",
+            "spf1.staff.mail.aliyun.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "163.com",
+        "base_domain": "163.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "59.111.160.244"
+        ],
+        "ip_dla": "163.com",
+        "mx_servers": [
+            "163mx03.mxmail.netease.com",
+            "163mx01.mxmail.netease.com",
+            "163mx02.mxmail.netease.com",
+            "163mx00.mxmail.netease.com"
+        ],
+        "ns_servers": [
+            "ns1.nease.net",
+            "ns2.166.com",
+            "ns3.nease.net",
+            "ns4.nease.net",
+            "ns5.nease.net",
+            "ns6.nease.net",
+            "ns8.166.com"
+        ],
+        "spf_services": [
+            "spf.mail.163.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "none",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.com.eg",
+        "base_domain": "google.com.eg",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.250.120.94"
+        ],
+        "ip_dla": "google.com.eg",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "booking.com",
+        "base_domain": "booking.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "13.227.146.90",
+            "13.227.146.114",
+            "13.227.146.124",
+            "13.227.146.38"
+        ],
+        "ip_dla": "booking.com",
+        "mx_servers": [
+            "mxa-0032a201.gslb.pphosted.com",
+            "mxb-0032a201.gslb.pphosted.com"
+        ],
+        "ns_servers": [
+            "ns-1288.awsdns-33.org",
+            "ns-1959.awsdns-52.co.uk",
+            "ns-508.awsdns-63.com",
+            "ns-716.awsdns-25.net"
+        ],
+        "spf_services": [
+            "%{ir}.%{v}.%{d}.spf.has.pphosted.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "bbc.co.uk",
+        "base_domain": "bbc.co.uk",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "151.101.192.81",
+            "151.101.0.81",
+            "151.101.64.81",
+            "151.101.128.81"
+        ],
+        "ip_dla": "bbc.co.uk",
+        "mx_servers": [
+            "cluster1.eu.messagelabs.com",
+            "cluster1a.eu.messagelabs.com"
+        ],
+        "ns_servers": [
+            "ddns0.bbc.co.uk",
+            "ddns0.bbc.com",
+            "ddns1.bbc.co.uk",
+            "ddns1.bbc.com",
+            "dns0.bbc.co.uk",
+            "dns0.bbc.com",
+            "dns1.bbc.co.uk",
+            "dns1.bbc.com"
+        ],
+        "spf_services": [
+            "spf.sis.bbc.co.uk",
+            "spf.messagelabs.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.com.pk",
+        "base_domain": "google.com.pk",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.251.98.94"
+        ],
+        "ip_dla": "google.com.pk",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.com.sa",
+        "base_domain": "google.com.sa",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.250.109.94"
+        ],
+        "ip_dla": "google.com.sa",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "wikia.com",
+        "base_domain": "wikia.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "162.159.142.170",
+            "172.66.2.166"
+        ],
+        "ip_dla": "wikia.com",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns-1584.awsdns-06.co.uk",
+            "ns-330.awsdns-41.com",
+            "ns-763.awsdns-31.net"
+        ],
+        "spf_services": [
+            "_spf.google.com",
+            "mail.zendesk.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": "quarantine",
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "amazon.cn",
+        "base_domain": "amazon.cn",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "54.222.60.218"
+        ],
+        "ip_dla": "amazon.cn",
+        "mx_servers": [
+            "amazon-smtp.amazon.com"
+        ],
+        "ns_servers": [
+            "ns-1756.awsdns-cn-45.net",
+            "ns-2540.awsdns-cn-30.biz",
+            "ns-3218.awsdns-cn-09.cn",
+            "ns-417.awsdns-cn-26.com",
+            "ns-intl-3218.awsdns-cn-09.cn",
+            "ns-intl-417.awsdns-cn-26.com"
+        ],
+        "spf_services": [
+            "amazon.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "indiatimes.com",
+        "base_domain": "indiatimes.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "104.81.62.228"
+        ],
+        "ip_dla": "indiatimes.com",
+        "mx_servers": [
+            "bounce.indiatimes.com"
+        ],
+        "ns_servers": [
+            "a1-127.akam.net",
+            "a2-65.akam.net",
+            "a26-66.akam.net",
+            "a28-67.akam.net",
+            "a9-64.akam.net"
+        ],
+        "spf_services": [
+            "tilc.in"
+        ],
+        "spf_all": "-all",
+        "spf_count": 2,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "youku.com",
+        "base_domain": "youku.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "106.11.43.215"
+        ],
+        "ip_dla": "youku.com",
+        "mx_servers": [
+            "mx2.youku.com",
+            "mx1.youku.com"
+        ],
+        "ns_servers": [
+            "dns1.youku.com",
+            "dns2.youku.com",
+            "dns3.youku.com",
+            "dns4.youku.com"
+        ],
+        "spf_services": [
+            "spf1.staff.mail.aliyun.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "espn.go.com",
+        "base_domain": "go.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "3.174.230.8",
+            "3.174.230.128",
+            "3.174.230.129",
+            "3.174.230.116"
+        ],
+        "ip_dla": "espn.go.com",
+        "mx_servers": [],
+        "ns_servers": [
+            "ns1.twdcns.com",
+            "ns2.twdcns.com",
+            "ns3.twdcns.info",
+            "ns4.twdcns.info",
+            "ns5.twdcns.co.uk",
+            "ns6.twdcns.co.uk"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "livedoor.jp",
+        "base_domain": "livedoor.jp",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "147.92.240.79"
+        ],
+        "ip_dla": "livedoor.jp",
+        "mx_servers": [],
+        "ns_servers": [
+            "ns-1490.awsdns-58.org",
+            "ns-2044.awsdns-63.co.uk",
+            "ns-292.awsdns-36.com",
+            "ns-815.awsdns-37.net"
+        ],
+        "spf_services": [
+            "spf.livedoor.net"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "ebay.co.uk",
+        "base_domain": "ebay.co.uk",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "184.86.103.213",
+            "184.86.103.216"
+        ],
+        "ip_dla": "ebay.co.uk",
+        "mx_servers": [
+            "mx1.hc2186-24.iphmx.com",
+            "mx2.hc2186-24.iphmx.com"
+        ],
+        "ns_servers": [
+            "dns1.p06.nsone.net",
+            "dns2.p06.nsone.net",
+            "dns3.p06.nsone.net",
+            "dns4.p06.nsone.net",
+            "ns01.ebaydns.com",
+            "ns02.ebaydns.com",
+            "ns03.ebaydns.com",
+            "ns04.ebaydns.com"
+        ],
+        "spf_services": [
+            "p._spf.ebay.com",
+            "c._spf.ebay.com",
+            "em6952.ebay.co.uk",
+            "eu.khoros-mail.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.co.th",
+        "base_domain": "google.co.th",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.250.109.94"
+        ],
+        "ip_dla": "google.co.th",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.com.ar",
+        "base_domain": "google.com.ar",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.251.98.94"
+        ],
+        "ip_dla": "google.com.ar",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "youth.cn",
+        "base_domain": "youth.cn",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "128.75.253.226"
+        ],
+        "ip_dla": "youth.cn",
+        "mx_servers": [
+            "mailgw.youth.cn",
+            "mail.youth.cn"
+        ],
+        "ns_servers": [
+            "ns1.k618.cn",
+            "ns2.k618.cn",
+            "ns3.k618.cn",
+            "ns4.k618.cn",
+            "ns5.k618.cn"
+        ],
+        "spf_services": [],
+        "spf_all": null,
+        "spf_count": 0,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "ebay.de",
+        "base_domain": "ebay.de",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "2.21.23.217",
+            "2.21.23.214",
+            "2.21.23.205",
+            "2.21.23.219",
+            "2.21.23.215",
+            "2.21.23.209",
+            "2.21.23.222",
+            "2.21.23.223",
+            "2.21.23.197"
+        ],
+        "ip_dla": "ebay.de",
+        "mx_servers": [
+            "mx1.hc2186-24.iphmx.com",
+            "mx2.hc2186-24.iphmx.com"
+        ],
+        "ns_servers": [
+            "dns1.p06.nsone.net",
+            "dns2.p06.nsone.net",
+            "dns3.p06.nsone.net",
+            "dns4.p06.nsone.net",
+            "ns01.ebaydns.com",
+            "ns02.ebaydns.com",
+            "ns03.ebaydns.com",
+            "ns04.ebaydns.com"
+        ],
+        "spf_services": [
+            "c._spf.ebay.com",
+            "p._spf.ebay.com",
+            "spfa.myconvento.com",
+            "eu.khoros-mail.com",
+            "amazonses.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "china.com.cn",
+        "base_domain": "china.com.cn",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "202.130.245.42"
+        ],
+        "ip_dla": "china.com.cn",
+        "mx_servers": [
+            "eqmanager1.china.org.cn"
+        ],
+        "ns_servers": [
+            "ns1.china-online.com.cn",
+            "ns1.china.org.cn"
+        ],
+        "spf_services": [],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.com.tw",
+        "base_domain": "google.com.tw",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.250.120.94"
+        ],
+        "ip_dla": "google.com.tw",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "dailymotion.com",
+        "base_domain": "dailymotion.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "195.8.215.136"
+        ],
+        "ip_dla": "dailymotion.com",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "a.dailymotion.com",
+            "b.dailymotion.com"
+        ],
+        "spf_services": [
+            "spf.protection.outlook.com",
+            "_spf.salesforce.com",
+            "_spf.google.com",
+            "147912932.spf06.hubspotemail.net",
+            "spfa.dailymotion.com",
+            "spfb.dailymotion.com",
+            "spfc.dailymotion.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.co.kr",
+        "base_domain": "google.co.kr",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.251.98.94"
+        ],
+        "ip_dla": "google.co.kr",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "wittyfeed.com",
+        "base_domain": "wittyfeed.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "16.170.207.214"
+        ],
+        "ip_dla": "wittyfeed.com",
+        "mx_servers": [
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "aspmx.l.google.com",
+            "alt3.aspmx.l.google.com",
+            "alt4.aspmx.l.google.com"
+        ],
+        "ns_servers": [
+            "duke.ns.cloudflare.com",
+            "michelle.ns.cloudflare.com"
+        ],
+        "spf_services": [],
+        "spf_all": null,
+        "spf_count": 0,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "twitch.tv",
+        "base_domain": "twitch.tv",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "151.101.194.167",
+            "151.101.2.167",
+            "151.101.66.167",
+            "151.101.130.167"
+        ],
+        "ip_dla": "twitch.tv",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "aspmx2.googlemail.com",
+            "aspmx3.googlemail.com"
+        ],
+        "ns_servers": [
+            "ns-1450.awsdns-53.org",
+            "ns-1778.awsdns-30.co.uk",
+            "ns-219.awsdns-27.com",
+            "ns-664.awsdns-19.net"
+        ],
+        "spf_services": [
+            "_spf.google.com",
+            "amazonses.com",
+            "_spf.twitch.tv",
+            "aspmx.pardot.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "bankofamerica.com",
+        "base_domain": "bankofamerica.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "3.173.21.90",
+            "3.173.22.90",
+            "3.173.23.90"
+        ],
+        "ip_dla": "bankofamerica.com",
+        "mx_servers": [
+            "mxa-0000ec05.gslb.pphosted.com",
+            "mxb-0000ec05.gslb.pphosted.com"
+        ],
+        "ns_servers": [
+            "a.ns-bac.com",
+            "b.ns-bac.org",
+            "c.ns-bac.net",
+            "d.ns-bac.info",
+            "e.ns-boa.biz",
+            "f.ns-boa.us",
+            "g.ns-bac.com"
+        ],
+        "spf_services": [
+            "spf-0000ec15.pphosted.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "quora.com",
+        "base_domain": "quora.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "162.159.152.17",
+            "162.159.153.247"
+        ],
+        "ip_dla": "quora.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "aspmx2.googlemail.com",
+            "aspmx3.googlemail.com"
+        ],
+        "ns_servers": [
+            "ns-1143.awsdns-14.org",
+            "ns-1573.awsdns-04.co.uk",
+            "ns-344.awsdns-43.com",
+            "ns-673.awsdns-20.net"
+        ],
+        "spf_services": [
+            "_spf1.quora.com",
+            "_spf2.quora.com",
+            "_spf.google.com",
+            "mail.zendesk.com",
+            "mailsenders.netsuite.com",
+            "mktomail.com",
+            "_spf.salesforce.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.nl",
+        "base_domain": "google.nl",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.250.109.94"
+        ],
+        "ip_dla": "google.nl",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "dmm.co.jp",
+        "base_domain": "dmm.co.jp",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "13.248.196.236"
+        ],
+        "ip_dla": "dmm.co.jp",
+        "mx_servers": [
+            "swiss.dmm.co.jp"
+        ],
+        "ns_servers": [
+            "a1-198.akam.net",
+            "a12-67.akam.net",
+            "a13-64.akam.net",
+            "a14-65.akam.net",
+            "a18-66.akam.net",
+            "a9-67.akam.net",
+            "ns1.p201.dns.oraclecloud.net",
+            "ns2.p201.dns.oraclecloud.net",
+            "ns3.p201.dns.oraclecloud.net",
+            "ns4.p201.dns.oraclecloud.net"
+        ],
+        "spf_services": [
+            "cust-spf.exacttarget.com",
+            "md93.maildealer.jp"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "none",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "popads.net",
+        "base_domain": "popads.net",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "216.21.13.12",
+            "216.21.13.13"
+        ],
+        "ip_dla": "popads.net",
+        "mx_servers": [
+            "popads-net.mail.protection.outlook.com"
+        ],
+        "ns_servers": [
+            "coco.bunny.net",
+            "kiki.bunny.net"
+        ],
+        "spf_services": [
+            "sendgrid.net",
+            "_spf.zdsys.com",
+            "spf.protection.outlook.com",
+            "mail.zendesk.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "adf.ly",
+        "base_domain": "adf.ly",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "188.114.97.11",
+            "188.114.96.11"
+        ],
+        "ip_dla": "adf.ly",
+        "mx_servers": [
+            "route3.mx.cloudflare.net",
+            "route1.mx.cloudflare.net",
+            "route2.mx.cloudflare.net"
+        ],
+        "ns_servers": [
+            "jim.ns.cloudflare.com",
+            "zara.ns.cloudflare.com"
+        ],
+        "spf_services": [
+            "_spf.mx.cloudflare.net"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "none",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "bbc.com",
+        "base_domain": "bbc.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "151.101.128.81",
+            "151.101.192.81",
+            "151.101.0.81",
+            "151.101.64.81"
+        ],
+        "ip_dla": "bbc.com",
+        "mx_servers": [
+            "cluster8.eu.messagelabs.com",
+            "cluster8a.eu.messagelabs.com"
+        ],
+        "ns_servers": [
+            "ddns0.bbc.co.uk",
+            "ddns0.bbc.com",
+            "ddns1.bbc.co.uk",
+            "ddns1.bbc.com",
+            "dns0.bbc.co.uk",
+            "dns0.bbc.com",
+            "dns1.bbc.co.uk",
+            "dns1.bbc.com"
+        ],
+        "spf_services": [
+            "spf.messagelabs.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "huffingtonpost.com",
+        "base_domain": "huffingtonpost.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "3.174.230.102",
+            "3.174.230.20",
+            "3.174.230.61",
+            "3.174.230.129"
+        ],
+        "ip_dla": "huffingtonpost.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "alt3.aspmx.l.google.com",
+            "alt4.aspmx.l.google.com"
+        ],
+        "ns_servers": [
+            "ns-1205.awsdns-22.org",
+            "ns-2006.awsdns-58.co.uk",
+            "ns-287.awsdns-35.com",
+            "ns-559.awsdns-05.net"
+        ],
+        "spf_services": [
+            "_spf.createsend.com",
+            "aspmx.sailthru.com",
+            "_spf.google.com",
+            "amazonses.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "cnzz.com",
+        "base_domain": "cnzz.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "59.82.60.44"
+        ],
+        "ip_dla": "cnzz.com",
+        "mx_servers": [
+            "mx.cnzz.com"
+        ],
+        "ns_servers": [
+            "ns1.alibabadns.com",
+            "ns2.alibabadns.com"
+        ],
+        "spf_services": [
+            "spf.mxhichina.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "buzzfeed.com",
+        "base_domain": "buzzfeed.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "151.101.2.114",
+            "151.101.66.114",
+            "151.101.130.114",
+            "151.101.194.114"
+        ],
+        "ip_dla": "buzzfeed.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "aspmx2.googlemail.com",
+            "aspmx3.googlemail.com",
+            "aspmx4.googlemail.com",
+            "aspmx5.googlemail.com"
+        ],
+        "ns_servers": [
+            "ns-1015.awsdns-62.net",
+            "ns-1367.awsdns-42.org",
+            "ns-1554.awsdns-02.co.uk",
+            "ns-166.awsdns-20.com"
+        ],
+        "spf_services": [
+            "_spf.google.com",
+            "mailgun.org",
+            "aspmx.sailthru.com",
+            "spf1.buzzfeed.com",
+            "spf2.buzzfeed.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "amazonaws.com",
+        "base_domain": "amazonaws.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "166.117.149.112",
+            "15.197.250.250"
+        ],
+        "ip_dla": "amazonaws.com",
+        "mx_servers": [
+            "amazon-smtp.amazon.com"
+        ],
+        "ns_servers": [
+            "ns-1321.awsdns-37.org",
+            "ns-1670.awsdns-16.co.uk",
+            "ns-27.awsdns-03.com",
+            "ns-967.awsdns-56.net"
+        ],
+        "spf_services": [
+            "amazon.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": "none",
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "dailymail.co.uk",
+        "base_domain": "dailymail.co.uk",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "23.197.161.5"
+        ],
+        "ip_dla": "dailymail.co.uk",
+        "mx_servers": [
+            "dailymail-co-uk.mail.protection.outlook.com"
+        ],
+        "ns_servers": [
+            "a1-204.akam.net",
+            "a16-67.akam.net",
+            "a24-65.akam.net",
+            "a4-67.akam.net",
+            "a6-64.akam.net",
+            "a7-66.akam.net"
+        ],
+        "spf_services": [
+            "spf.protection.outlook.com",
+            "aspmx.sailthru.com",
+            "_spf.google.com",
+            "eu._netblocks.mimecast.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "tudou.com",
+        "base_domain": "tudou.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "106.11.43.246"
+        ],
+        "ip_dla": "tudou.com",
+        "mx_servers": [
+            "mx1.tudou.com",
+            "mx2.tudou.com"
+        ],
+        "ns_servers": [
+            "dns1.youku.com",
+            "dns2.youku.com",
+            "dns3.youku.com",
+            "dns4.youku.com"
+        ],
+        "spf_services": [
+            "spf1.staff.mail.aliyun.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "none",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "wellsfargo.com",
+        "base_domain": "wellsfargo.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "23.219.79.85",
+            "23.219.79.89"
+        ],
+        "ip_dla": "wellsfargo.com",
+        "mx_servers": [
+            "mxb-00004003.gslb.pphosted.com",
+            "mxa-00004003.gslb.pphosted.com",
+            "mx0b-00004003.pphosted.com",
+            "mx0a-00004003.pphosted.com"
+        ],
+        "ns_servers": [
+            "a1-189.akam.net",
+            "a2-64.akam.net",
+            "a24-66.akam.net",
+            "edns1.ultradns.biz",
+            "edns1.ultradns.com",
+            "edns1.ultradns.net",
+            "edns1.ultradns.org"
+        ],
+        "spf_services": [
+            "%{ir}.%{v}.%{d}.spf.has.pphosted.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "ettoday.net",
+        "base_domain": "ettoday.net",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "219.85.79.131"
+        ],
+        "ip_dla": "ettoday.net",
+        "mx_servers": [
+            "ettoday-net.mail.protection.outlook.com",
+            "mail.ettoday.net",
+            "ns1.ettoday.net",
+            "relay.ettoday.net",
+            "jp1-aspmx1.worksmobile.com",
+            "jp1-aspmx2.worksmobile.com",
+            "epaper.ettoday.net"
+        ],
+        "ns_servers": [
+            "ns1.ettoday.net",
+            "ns2.ettoday.net"
+        ],
+        "spf_services": [
+            "spf.protection.outlook.com",
+            "_spf.google.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "zillow.com",
+        "base_domain": "zillow.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "18.244.146.110",
+            "18.244.146.87",
+            "18.244.146.36",
+            "18.244.146.79"
+        ],
+        "ip_dla": "zillow.com",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns-1126.awsdns-12.org",
+            "ns-188.awsdns-23.com",
+            "ns-1978.awsdns-55.co.uk",
+            "ns-709.awsdns-24.net"
+        ],
+        "spf_services": [
+            "spf.protection.outlook.com",
+            "mail.zendesk.com",
+            "_spf.salesforce.com",
+            "_spf1.zillow.com",
+            "_spf.google.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": "quarantine",
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "etsy.com",
+        "base_domain": "etsy.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "151.101.65.224",
+            "151.101.129.224",
+            "151.101.193.224",
+            "151.101.1.224"
+        ],
+        "ip_dla": "etsy.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "aspmx2.googlemail.com",
+            "aspmx3.googlemail.com"
+        ],
+        "ns_servers": [
+            "dns1.p03.nsone.net",
+            "dns3.p03.nsone.net",
+            "ns-1264.awsdns-30.org",
+            "ns-162.awsdns-20.com"
+        ],
+        "spf_services": [
+            "servers.mcsv.net",
+            "mail.zendesk.com",
+            "amazonses.com",
+            "_netblocks.google.com",
+            "_netblocks2.google.com",
+            "_netblocks3.google.com",
+            "cvent-planner.com",
+            "mail.clinchtalent.com",
+            "spf.redpoints.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "ameblo.jp",
+        "base_domain": "ameblo.jp",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "199.232.210.133",
+            "199.232.214.133"
+        ],
+        "ip_dla": "ameblo.jp",
+        "mx_servers": [
+            "mail.ameblo.jp"
+        ],
+        "ns_servers": [
+            "ns-1218.awsdns-24.org",
+            "ns-124.awsdns-15.com",
+            "ns-2038.awsdns-62.co.uk",
+            "ns-863.awsdns-43.net"
+        ],
+        "spf_services": [
+            "spf-a.ameba.jp",
+            "spf.repica.jp"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "none",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "globo.com",
+        "base_domain": "globo.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "186.192.83.12"
+        ],
+        "ip_dla": "globo.com",
+        "mx_servers": [
+            "smtp.globo.com"
+        ],
+        "ns_servers": [
+            "ns01.globo.com",
+            "ns02.globo.com",
+            "ns03.globo.com",
+            "ns04.globo.com"
+        ],
+        "spf_services": [
+            "_gl1.globo.com",
+            "_lw1.globo.com",
+            "_lw2.globo.com",
+            "_spf.directtalk.com.br",
+            "_spf.salesforce.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "none",
+        "dmarc_sp": "none",
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "walmart.com",
+        "base_domain": "walmart.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "95.101.200.192"
+        ],
+        "ip_dla": "walmart.com",
+        "mx_servers": [
+            "mxa-000c7201.gslb.pphosted.com",
+            "mxb-000c7201.gslb.pphosted.com"
+        ],
+        "ns_servers": [
+            "a1-185.akam.net",
+            "a10-66.akam.net",
+            "a22-67.akam.net",
+            "a3-64.akam.net",
+            "a5-65.akam.net",
+            "a8-66.akam.net",
+            "pdnswm1.ultradns.net",
+            "pdnswm2.ultradns.net",
+            "pdnswm3.ultradns.org",
+            "pdnswm4.ultradns.org",
+            "pdnswm5.ultradns.info",
+            "pdnswm6.ultradns.co.uk"
+        ],
+        "spf_services": [
+            "%{ir}.%{v}.%{d}.spf.has.pphosted.com",
+            "_netblocks.walmart.com",
+            "_vspf1.walmart.com",
+            "_vspf2.walmart.com",
+            "_vspf3.walmart.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "detail.tmall.com",
+        "base_domain": "tmall.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "43.109.10.31",
+            "43.109.10.32",
+            "43.109.10.33",
+            "43.109.10.34",
+            "43.109.10.35",
+            "43.109.10.36",
+            "43.109.10.29",
+            "43.109.10.30"
+        ],
+        "ip_dla": "detail.tmall.com",
+        "mx_servers": [
+            "mx1.alibaba-inc.com"
+        ],
+        "ns_servers": [
+            "ns4.taobao.com",
+            "ns5.taobao.com",
+            "ns6.taobao.com",
+            "ns7.taobao.com"
+        ],
+        "spf_services": [
+            "spf1.staff.mail.aliyun.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "uol.com.br",
+        "base_domain": "uol.com.br",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "200.147.35.149"
+        ],
+        "ip_dla": "uol.com.br",
+        "mx_servers": [
+            "mx.uol.com.br"
+        ],
+        "ns_servers": [
+            "borges.uol.com.br",
+            "charles.uol.com.br",
+            "eliot.uol.com.br"
+        ],
+        "spf_services": [
+            "spf.uol.com.br",
+            "spfexcl.uol.com.br",
+            "relays.uol.com.br"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "none",
+        "dmarc_sp": "none",
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "indeed.com",
+        "base_domain": "indeed.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "162.159.130.67",
+            "162.159.129.67"
+        ],
+        "ip_dla": "indeed.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "aspmx2.googlemail.com",
+            "aspmx3.googlemail.com"
+        ],
+        "ns_servers": [
+            "brit.ns.cloudflare.com",
+            "kevin.ns.cloudflare.com"
+        ],
+        "spf_services": [
+            "mail.zendesk.com",
+            "mktomail.com",
+            "spf.mptx.jp",
+            "_netblocks2.google.com",
+            "spf.haihaimail.jp",
+            "_spf1.indeed.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": "reject",
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "yelp.com",
+        "base_domain": "yelp.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "140.248.136.116"
+        ],
+        "ip_dla": "yelp.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "alt4.aspmx.l.google.com",
+            "alt3.aspmx.l.google.com"
+        ],
+        "ns_servers": [
+            "dns1.p06.nsone.net",
+            "dns2.p06.nsone.net",
+            "dns3.p06.nsone.net",
+            "dns4.p06.nsone.net",
+            "ns01.midtowndoornailns.com",
+            "ns02.midtowndoornailns.com",
+            "ns03.midtowndoornailns.com",
+            "ns04.midtowndoornailns.com"
+        ],
+        "spf_services": [
+            "everbridge.net",
+            "yelp.com._nspf.vali.email",
+            "%{i}._ip.%{h}._ehlo.%{d}._spf.vali.email"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "blogspot.in",
+        "base_domain": "blogspot.in",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.250.130.191"
+        ],
+        "ip_dla": "blogspot.in",
+        "mx_servers": [],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "avito.ru",
+        "base_domain": "avito.ru",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "176.114.122.24",
+            "176.114.124.24",
+            "176.114.120.24"
+        ],
+        "ip_dla": "avito.ru",
+        "mx_servers": [
+            "exchange.avito.ru"
+        ],
+        "ns_servers": [
+            "ns1.edgedns.ru",
+            "ns2.edgedns.world"
+        ],
+        "spf_services": [
+            "spf.unisender.com",
+            "_spf.salesforce.com",
+            "spf.protection.outlook.com",
+            "spf.sendsay.ru",
+            "spf.akmta.net"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": "none",
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "aol.com",
+        "base_domain": "aol.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "184.196.171.94",
+            "35.168.135.60",
+            "34.239.203.39"
+        ],
+        "ip_dla": "aol.com",
+        "mx_servers": [
+            "mx-aol.mail.gm0.yahoodns.net"
+        ],
+        "ns_servers": [
+            "ns-1271.awsdns-30.org",
+            "ns-1805.awsdns-33.co.uk",
+            "ns-220.awsdns-27.com",
+            "ns-867.awsdns-44.net"
+        ],
+        "spf_services": [
+            "_spf.mail.yahoo.com"
+        ],
+        "spf_all": "?all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "detik.com",
+        "base_domain": "detik.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "103.49.221.211",
+            "203.190.242.211"
+        ],
+        "ip_dla": "detik.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "aspmx5.googlemail.com",
+            "aspmx4.googlemail.com",
+            "aspmx3.googlemail.com",
+            "aspmx2.googlemail.com"
+        ],
+        "ns_servers": [
+            "ns.detik.com",
+            "ns.detik.net.id",
+            "ns1.detik.com",
+            "ns1.detik.net.id",
+            "ns2.detik.com",
+            "ns2.detik.net.id"
+        ],
+        "spf_services": [
+            "_spf.google.com",
+            "amazonses.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "zhihu.com",
+        "base_domain": "zhihu.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "43.135.83.2"
+        ],
+        "ip_dla": "zhihu.com",
+        "mx_servers": [
+            "mxbiz1.qq.com",
+            "mxbiz2.qq.com"
+        ],
+        "ns_servers": [
+            "ns3.dnsv5.com",
+            "ns4.dnsv5.com"
+        ],
+        "spf_services": [
+            "spf.mail.qq.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "slideshare.net",
+        "base_domain": "slideshare.net",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "151.101.130.152",
+            "151.101.2.152",
+            "151.101.194.152",
+            "151.101.66.152"
+        ],
+        "ip_dla": "slideshare.net",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns-1225.awsdns-25.org",
+            "ns-1650.awsdns-14.co.uk",
+            "ns-178.awsdns-22.com",
+            "ns-802.awsdns-36.net"
+        ],
+        "spf_services": [],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "bilibili.com",
+        "base_domain": "bilibili.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "47.103.24.173",
+            "139.159.241.37",
+            "8.134.50.24"
+        ],
+        "ip_dla": "bilibili.com",
+        "mx_servers": [
+            "mgw.bilibili.co",
+            "bilibili-com.mail.protection.partner.outlook.cn"
+        ],
+        "ns_servers": [
+            "ns3.dnsv5.com",
+            "ns4.dnsv5.com"
+        ],
+        "spf_services": [
+            "spf.protection.partner.outlook.cn"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": "none",
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "directrev.com",
+        "base_domain": "directrev.com",
+        "strona_istnieje": false,
+        "hosting_ips": [],
+        "ip_dla": null,
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "aspmx2.googlemail.com",
+            "aspmx3.googlemail.com"
+        ],
+        "ns_servers": [
+            "chip.ns.cloudflare.com",
+            "lady.ns.cloudflare.com"
+        ],
+        "spf_services": [],
+        "spf_all": null,
+        "spf_count": 0,
+        "dmarc_present": true,
+        "dmarc_policy": "none",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.gr",
+        "base_domain": "google.gr",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.251.98.94"
+        ],
+        "ip_dla": "google.gr",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "cnet.com",
+        "base_domain": "cnet.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "104.18.32.198",
+            "172.64.155.58"
+        ],
+        "ip_dla": "cnet.com",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "aria.ns.cloudflare.com",
+            "owen.ns.cloudflare.com"
+        ],
+        "spf_services": [
+            "_spf.google.com",
+            "_spf.salesforce.com",
+            "spf.protection.outlook.com",
+            "spf_c.oraclecloud.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "soundcloud.com",
+        "base_domain": "soundcloud.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "52.84.150.52",
+            "52.84.150.57",
+            "52.84.150.35",
+            "52.84.150.39"
+        ],
+        "ip_dla": "soundcloud.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "aspmx2.googlemail.com",
+            "aspmx3.googlemail.com"
+        ],
+        "ns_servers": [
+            "ns-1445.awsdns-52.org",
+            "ns-1745.awsdns-26.co.uk",
+            "ns-56.awsdns-07.com",
+            "ns-799.awsdns-35.net"
+        ],
+        "spf_services": [
+            "_spf.google.com",
+            "spf.mandrillapp.com",
+            "7303199.spf04.hubspotemail.net",
+            "spf.extole.io"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": "reject",
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.co.za",
+        "base_domain": "google.co.za",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.250.130.94"
+        ],
+        "ip_dla": "google.co.za",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "so.com",
+        "base_domain": "so.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "104.192.110.226"
+        ],
+        "ip_dla": "so.com",
+        "mx_servers": [],
+        "ns_servers": [
+            "dns1.360safe.com",
+            "dns2.360safe.com",
+            "dns3.360safe.com",
+            "dns7.360safe.com",
+            "dns8.360safe.com",
+            "dns9.360safe.com"
+        ],
+        "spf_services": [
+            "spf1.360.cn"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "weather.com",
+        "base_domain": "weather.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "23.65.119.7"
+        ],
+        "ip_dla": "weather.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "aspmx2.googlemail.com",
+            "aspmx3.googlemail.com"
+        ],
+        "ns_servers": [
+            "a1-70.akam.net",
+            "a10-65.akam.net",
+            "a11-66.akam.net",
+            "a13-67.akam.net",
+            "a14-64.akam.net",
+            "a24-65.akam.net"
+        ],
+        "spf_services": [
+            "_spf.google.com",
+            "amazonses.com",
+            "mktomail.com",
+            "spf.mandrillapp.com",
+            "_spf.salesforce.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "kakaku.com",
+        "base_domain": "kakaku.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "172.66.1.62",
+            "162.159.141.66"
+        ],
+        "ip_dla": "kakaku.com",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns-1440.awsdns-52.org",
+            "ns-1784.awsdns-31.co.uk",
+            "ns-333.awsdns-41.com",
+            "ns-566.awsdns-06.net"
+        ],
+        "spf_services": [
+            "spf1.kakaku.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.com.ua",
+        "base_domain": "google.com.ua",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.251.98.94"
+        ],
+        "ip_dla": "google.com.ua",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "theladbible.com",
+        "base_domain": "theladbible.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "104.21.60.254",
+            "172.67.204.9"
+        ],
+        "ip_dla": "theladbible.com",
+        "mx_servers": [
+            "mx-01-eu-west-1.prod.hydra.sophos.com",
+            "mx-02-eu-west-1.prod.hydra.sophos.com"
+        ],
+        "ns_servers": [
+            "amy.ns.cloudflare.com",
+            "cody.ns.cloudflare.com"
+        ],
+        "spf_services": [
+            "spf.protection.outlook.com",
+            "spfcloud.letsignit.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "none",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "goo.ne.jp",
+        "base_domain": "goo.ne.jp",
+        "strona_istnieje": false,
+        "hosting_ips": [],
+        "ip_dla": null,
+        "mx_servers": [
+            ""
+        ],
+        "ns_servers": [
+            "a1-190.akam.net",
+            "a10-65.akam.net",
+            "a11-66.akam.net",
+            "a12-67.akam.net",
+            "a22-64.akam.net",
+            "a3-65.akam.net"
+        ],
+        "spf_services": [
+            "spf001.goo.ne.jp",
+            "spf002.goo.ne.jp",
+            "spf101.goo.ne.jp",
+            "spf102.goo.ne.jp",
+            "spf105.goo.ne.jp",
+            "spf106.goo.ne.jp",
+            "rnmk.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "theguardian.com",
+        "base_domain": "theguardian.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "151.101.65.111",
+            "151.101.129.111",
+            "151.101.193.111",
+            "151.101.1.111"
+        ],
+        "ip_dla": "theguardian.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt4.aspmx.l.google.com",
+            "alt3.aspmx.l.google.com"
+        ],
+        "ns_servers": [
+            "dns1.p04.nsone.net",
+            "dns2.p04.nsone.net",
+            "dns3.p04.nsone.net",
+            "dns4.p04.nsone.net",
+            "ns01.theguardiandns.com",
+            "ns02.theguardiandns.com",
+            "ns03.theguardiandns.com",
+            "ns04.theguardiandns.com"
+        ],
+        "spf_services": [
+            "_spf.google.com",
+            "spf_c.oraclecloud.com",
+            "_spf.salesforce.com",
+            "_spf1.theguardian.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": true,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "vice.com",
+        "base_domain": "vice.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "192.0.66.177"
+        ],
+        "ip_dla": "vice.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "alt3.aspmx.l.google.com",
+            "alt4.aspmx.l.google.com"
+        ],
+        "ns_servers": [
+            "ns-1136.awsdns-14.org",
+            "ns-1767.awsdns-28.co.uk",
+            "ns-409.awsdns-51.com",
+            "ns-851.awsdns-42.net"
+        ],
+        "spf_services": [
+            "_spf.google.com",
+            "amazonses.com",
+            "servers.mcsv.net",
+            "_spf-1.vice.com",
+            "_spf-2.vice.com",
+            "_spf-3.vice.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "naver.jp",
+        "base_domain": "naver.jp",
+        "strona_istnieje": false,
+        "hosting_ips": [],
+        "ip_dla": null,
+        "mx_servers": [],
+        "ns_servers": [
+            "ans1.linecorp.com",
+            "ans2.linecorp.com",
+            "ns1.naver.jp",
+            "ns2.naver.jp"
+        ],
+        "spf_services": [
+            "naver.com",
+            "spf.naver.jp"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "gfycat.com",
+        "base_domain": "gfycat.com",
+        "strona_istnieje": false,
+        "hosting_ips": [],
+        "ip_dla": null,
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "alt3.aspmx.l.google.com",
+            "alt4.aspmx.l.google.com",
+            "ms=ms61098056"
+        ],
+        "ns_servers": [
+            "ns-102.awsdns-12.com",
+            "ns-1470.awsdns-55.org",
+            "ns-1966.awsdns-53.co.uk",
+            "ns-947.awsdns-54.net"
+        ],
+        "spf_services": [
+            "amazonses.com",
+            "servers.mcsv.net"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "flickr.com",
+        "base_domain": "flickr.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "18.66.233.20",
+            "18.66.233.22",
+            "18.66.233.61",
+            "18.66.233.54"
+        ],
+        "ip_dla": "flickr.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "aspmx2.googlemail.com",
+            "aspmx3.googlemail.com"
+        ],
+        "ns_servers": [
+            "ns-1244.awsdns-27.org",
+            "ns-1683.awsdns-18.co.uk",
+            "ns-421.awsdns-52.com",
+            "ns-573.awsdns-07.net"
+        ],
+        "spf_services": [
+            "_spf.flickr_com._d.easydmarc.pro"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "stackexchange.com",
+        "base_domain": "stackexchange.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "198.252.206.1"
+        ],
+        "ip_dla": "stackexchange.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "alt3.aspmx.l.google.com",
+            "alt4.aspmx.l.google.com"
+        ],
+        "ns_servers": [
+            "damian.ns.cloudflare.com",
+            "sureena.ns.cloudflare.com"
+        ],
+        "spf_services": [
+            "_spf.google.com",
+            "mailgun.org",
+            "sendgrid.net",
+            "mail.zendesk.com",
+            "spf.tipalti.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "amazon.it",
+        "base_domain": "amazon.it",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "3.253.170.137",
+            "3.253.168.26",
+            "3.253.168.74"
+        ],
+        "ip_dla": "amazon.it",
+        "mx_servers": [
+            "amazon-smtp.amazon.com"
+        ],
+        "ns_servers": [
+            "ns2.amzndns.co.uk",
+            "ns2.amzndns.com",
+            "ns2.amzndns.net",
+            "ns2.amzndns.org"
+        ],
+        "spf_services": [
+            "amazon.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "washingtonpost.com",
+        "base_domain": "washingtonpost.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "18.66.233.98",
+            "18.66.233.2",
+            "18.66.233.129",
+            "18.66.233.60"
+        ],
+        "ip_dla": "washingtonpost.com",
+        "mx_servers": [
+            "mxa-001a3c01.gslb.pphosted.com",
+            "mxb-001a3c01.gslb.pphosted.com"
+        ],
+        "ns_servers": [
+            "ns-1027.awsdns-00.org",
+            "ns-1840.awsdns-38.co.uk",
+            "ns-404.awsdns-50.com",
+            "ns-666.awsdns-19.net",
+            "sdns34.ultradns.biz",
+            "sdns34.ultradns.com",
+            "sdns34.ultradns.net",
+            "sdns34.ultradns.org"
+        ],
+        "spf_services": [
+            "spf.protection.outlook.com",
+            "madgexjb.com",
+            "spf-001a3c01.pphosted.com",
+            "amazonses.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "taringa.net",
+        "base_domain": "taringa.net",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "13.227.146.76",
+            "13.227.146.38",
+            "13.227.146.27",
+            "13.227.146.42"
+        ],
+        "ip_dla": "taringa.net",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "alt3.aspmx.l.google.com",
+            "alt4.aspmx.l.google.com"
+        ],
+        "ns_servers": [
+            "ns-1048.awsdns-03.org",
+            "ns-2041.awsdns-63.co.uk",
+            "ns-454.awsdns-56.com",
+            "ns-584.awsdns-09.net"
+        ],
+        "spf_services": [
+            "spf.sendinblue.com",
+            "_spf.google.com",
+            "mailer.tmailservice.net"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "none",
+        "dmarc_sp": "none",
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "taboola.com",
+        "base_domain": "taboola.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "151.101.2.132",
+            "151.101.66.132",
+            "151.101.130.132",
+            "151.101.194.132"
+        ],
+        "ip_dla": "taboola.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "aspmx2.googlemail.com",
+            "aspmx3.googlemail.com",
+            "aspmx4.googlemail.com",
+            "aspmx5.googlemail.com"
+        ],
+        "ns_servers": [
+            "dns1.p05.nsone.net",
+            "dns2.p05.nsone.net",
+            "dns3.p05.nsone.net",
+            "dns4.p05.nsone.net",
+            "ns01.dnsfaster.com",
+            "ns02.dnsfaster.com",
+            "ns03.dnsfaster.com",
+            "ns04.dnsfaster.com"
+        ],
+        "spf_services": [
+            "spf1.taboola.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "salesforce.com",
+        "base_domain": "salesforce.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "184.31.10.133",
+            "23.1.35.132",
+            "23.1.99.130",
+            "23.1.106.133",
+            "104.109.10.129",
+            "104.109.11.129",
+            "184.25.179.132",
+            "184.31.3.130"
+        ],
+        "ip_dla": "salesforce.com",
+        "mx_servers": [
+            "mxa-00177002.gslb.pphosted.com",
+            "mxb-00177002.gslb.pphosted.com"
+        ],
+        "ns_servers": [
+            "pch1.salesforce-dns.com",
+            "pch2.salesforce-dns.com",
+            "udns1.salesforce.com",
+            "udns2.salesforce.com",
+            "udns3.salesforce.com",
+            "udns4.salesforce.com"
+        ],
+        "spf_services": [
+            "_spf.google.com",
+            "_spf.salesforce.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "mediafire.com",
+        "base_domain": "mediafire.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "104.18.214.225",
+            "104.18.213.225"
+        ],
+        "ip_dla": "mediafire.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "alt3.aspmx.l.google.com",
+            "alt4.aspmx.l.google.com"
+        ],
+        "ns_servers": [
+            "ken.ns.cloudflare.com",
+            "lisa.ns.cloudflare.com"
+        ],
+        "spf_services": [
+            "email-secure.mediafire.com",
+            "_spf.google.com",
+            "spf.sendinblue.com",
+            "mail.zendesk.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": "reject",
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "tradeadexchange.com",
+        "base_domain": "tradeadexchange.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "188.114.96.11",
+            "188.114.97.11"
+        ],
+        "ip_dla": "tradeadexchange.com",
+        "mx_servers": [],
+        "ns_servers": [
+            "hank.ns.cloudflare.com",
+            "lady.ns.cloudflare.com"
+        ],
+        "spf_services": [],
+        "spf_all": null,
+        "spf_count": 0,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "uptodown.com",
+        "base_domain": "uptodown.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "51.210.117.80"
+        ],
+        "ip_dla": "uptodown.com",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "pns51.cloudns.net",
+            "pns52.cloudns.net",
+            "pns53.cloudns.net",
+            "pns54.cloudns.net"
+        ],
+        "spf_services": [
+            "_spf.google.com",
+            "spf.mandrillapp.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "none",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": true,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "foxnews.com",
+        "base_domain": "foxnews.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "23.214.209.137"
+        ],
+        "ip_dla": "foxnews.com",
+        "mx_servers": [
+            "mxa-00195501.gslb.pphosted.com",
+            "mxb-00195501.gslb.pphosted.com"
+        ],
+        "ns_servers": [
+            "ns01.dns.fox",
+            "ns01.foxdoua.com",
+            "ns02.dns.fox",
+            "ns02.foxdoua.com",
+            "ns03.dns.fox",
+            "ns03.foxdoua.com",
+            "ns04.dns.fox",
+            "ns04.foxdoua.com"
+        ],
+        "spf_services": [
+            "spf-00195501.pphosted.com",
+            "spf.protection.outlook.com",
+            "amazonses.com",
+            "mail.zendesk.com",
+            "_spf.google.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "liveadexchanger.com",
+        "base_domain": "liveadexchanger.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "104.17.86.45",
+            "104.16.157.49"
+        ],
+        "ip_dla": "liveadexchanger.com",
+        "mx_servers": [],
+        "ns_servers": [
+            "hank.ns.cloudflare.com",
+            "lady.ns.cloudflare.com"
+        ],
+        "spf_services": [],
+        "spf_all": null,
+        "spf_count": 0,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "google.com.ng",
+        "base_domain": "google.com.ng",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "142.250.109.94"
+        ],
+        "ip_dla": "google.com.ng",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns1.google.com",
+            "ns2.google.com",
+            "ns3.google.com",
+            "ns4.google.com"
+        ],
+        "spf_services": [],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "amazon.fr",
+        "base_domain": "amazon.fr",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "3.254.237.67",
+            "3.253.169.23",
+            "3.254.236.66"
+        ],
+        "ip_dla": "amazon.fr",
+        "mx_servers": [
+            "amazon-smtp.amazon.com"
+        ],
+        "ns_servers": [
+            "ns1.amzndns.co.uk",
+            "ns1.amzndns.com",
+            "ns1.amzndns.net",
+            "ns1.amzndns.org",
+            "ns2.amzndns.co.uk",
+            "ns2.amzndns.com",
+            "ns2.amzndns.net",
+            "ns2.amzndns.org"
+        ],
+        "spf_services": [
+            "spf.mandrillapp.com",
+            "amazon.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "quarantine",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "leboncoin.fr",
+        "base_domain": "leboncoin.fr",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "18.244.102.72",
+            "18.244.102.113",
+            "18.244.102.8",
+            "18.244.102.12"
+        ],
+        "ip_dla": "leboncoin.fr",
+        "mx_servers": [
+            "smtp.google.com",
+            "mx0.mail.ovh.net",
+            "mx1.mail.ovh.net",
+            "mx2.mail.ovh.net",
+            "mx3.mail.ovh.net",
+            "mx4.mail.ovh.net"
+        ],
+        "ns_servers": [
+            "ns-1125.awsdns-12.org",
+            "ns-2035.awsdns-62.co.uk",
+            "ns-422.awsdns-52.com",
+            "ns-533.awsdns-02.net"
+        ],
+        "spf_services": [
+            "mx.ovh.com",
+            "_spf.google.com",
+            "mail.zendesk.com",
+            "spf.mailjet.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "snapdeal.com",
+        "base_domain": "snapdeal.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "13.225.103.94",
+            "13.225.103.78",
+            "13.225.103.42",
+            "13.225.103.27"
+        ],
+        "ip_dla": "snapdeal.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "aspmx2.googlemail.com",
+            "aspmx3.googlemail.com"
+        ],
+        "ns_servers": [
+            "ns-1375.awsdns-43.org",
+            "ns-1767.awsdns-28.co.uk",
+            "ns-495.awsdns-61.com",
+            "ns-960.awsdns-56.net"
+        ],
+        "spf_services": [
+            "_spf.google.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "espncricinfo.com",
+        "base_domain": "espncricinfo.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "52.76.57.137",
+            "54.151.250.138"
+        ],
+        "ip_dla": "espncricinfo.com",
+        "mx_servers": [
+            "mail.cricinfo.com",
+            "mail2.cricinfo.com"
+        ],
+        "ns_servers": [
+            "ns-1329.awsdns-38.org",
+            "ns-1600.awsdns-08.co.uk",
+            "ns-475.awsdns-59.com",
+            "ns-859.awsdns-43.net"
+        ],
+        "spf_services": [],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "tripadvisor.com",
+        "base_domain": "tripadvisor.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "3.174.230.126",
+            "3.174.230.64",
+            "3.174.230.113",
+            "3.174.230.79"
+        ],
+        "ip_dla": "tripadvisor.com",
+        "mx_servers": [
+            "smtp.google.com"
+        ],
+        "ns_servers": [
+            "ns-1455.awsdns-53.org",
+            "ns-1702.awsdns-20.co.uk",
+            "ns-218.awsdns-27.com",
+            "ns-584.awsdns-09.net"
+        ],
+        "spf_services": [
+            "_spf.tripadvisor.com",
+            "mail.zendesk.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "forbes.com",
+        "base_domain": "forbes.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "151.101.130.49",
+            "151.101.194.49",
+            "151.101.2.49",
+            "151.101.66.49"
+        ],
+        "ip_dla": "forbes.com",
+        "mx_servers": [
+            "us-smtp-inbound-1.mimecast.com",
+            "us-smtp-inbound-2.mimecast.com"
+        ],
+        "ns_servers": [
+            "ns-1028.awsdns-00.org",
+            "ns-1637.awsdns-12.co.uk",
+            "ns-217.awsdns-27.com",
+            "ns-979.awsdns-58.net"
+        ],
+        "spf_services": [
+            "b45gkw7f._spf._d.mim.ec"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "godaddy.com",
+        "base_domain": "godaddy.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "160.153.0.1"
+        ],
+        "ip_dla": "godaddy.com",
+        "mx_servers": [
+            "godaddy-com.mail.protection.outlook.com"
+        ],
+        "ns_servers": [
+            "a1-245.akam.net",
+            "a11-64.akam.net",
+            "a20-65.akam.net",
+            "a6-66.akam.net",
+            "a8-67.akam.net",
+            "a9-67.akam.net",
+            "cns1.godaddy.com",
+            "cns2.godaddy.com"
+        ],
+        "spf_services": [
+            "spf-0.godaddy.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "target.com",
+        "base_domain": "target.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "151.101.194.187",
+            "151.101.130.187",
+            "151.101.66.187",
+            "151.101.2.187"
+        ],
+        "ip_dla": "target.com",
+        "mx_servers": [
+            "mxb-0020ab02.gslb.pphosted.com",
+            "mxa-0020ab02.gslb.pphosted.com"
+        ],
+        "ns_servers": [
+            "ns1-168.akam.net",
+            "ns4-65.akam.net",
+            "ns5-65.akam.net",
+            "ns7-64.akam.net"
+        ],
+        "spf_services": [
+            "%{ir}.%{v}.%{d}.spf.has.pphosted.com",
+            "aspmx.pardot.com"
+        ],
+        "spf_all": "~all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "bp.blogspot.com",
+        "base_domain": "bp.blogspot.com",
+        "strona_istnieje": false,
+        "hosting_ips": [],
+        "ip_dla": null,
+        "mx_servers": [],
+        "ns_servers": [],
+        "spf_services": [],
+        "spf_all": null,
+        "spf_count": 0,
+        "dmarc_present": false,
+        "dmarc_policy": null,
+        "dmarc_sp": null,
+        "dmarc_pct": null,
+        "mta_sts": false,
+        "caa": false,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "feedly.com",
+        "base_domain": "feedly.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "104.20.14.96",
+            "104.20.15.96"
+        ],
+        "ip_dla": "feedly.com",
+        "mx_servers": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com",
+            "alt2.aspmx.l.google.com",
+            "aspmx2.googlemail.com",
+            "aspmx3.googlemail.com"
+        ],
+        "ns_servers": [
+            "anna.ns.cloudflare.com",
+            "sid.ns.cloudflare.com"
+        ],
+        "spf_services": [
+            "_spf.google.com",
+            "spf.mtasv.net",
+            "helpscoutemail.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": true,
+        "caa": true,
+        "bledy_dns": []
+    },
+    {
+        "full_dns": "ikea.com",
+        "base_domain": "ikea.com",
+        "strona_istnieje": true,
+        "hosting_ips": [
+            "104.18.12.173",
+            "104.18.13.173"
+        ],
+        "ip_dla": "ikea.com",
+        "mx_servers": [
+            "ikea-com.i-v1.mx.microsoft"
+        ],
+        "ns_servers": [
+            "udns1.cscdns.net",
+            "udns2.cscdns.uk"
+        ],
+        "spf_services": [
+            "_spf.ikea.com",
+            "spf.protection.outlook.com"
+        ],
+        "spf_all": "-all",
+        "spf_count": 1,
+        "dmarc_present": true,
+        "dmarc_policy": "reject",
+        "dmarc_sp": null,
+        "dmarc_pct": 100,
+        "mta_sts": false,
+        "caa": true,
+        "bledy_dns": []
+    }
+]
